@@ -11,6 +11,7 @@ import { RemotionMotionProvider } from '../context/MotionContext';
 import { SLIDE_COMPONENTS } from '../slides';
 
 const TRANSITION_KINDS: TransitionKind[] = [
+  'fade',
   'slide-right',
   'fade',
   'slide-right',

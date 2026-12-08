@@ -1,4 +1,5 @@
 import React from 'react';
+import { Slide00Title } from './Slide00Title';
 import { Slide01Background } from './Slide01Background';
 import { Slide02Problem } from './Slide02Problem';
 import { Slide03Solution } from './Slide03Solution';
@@ -17,6 +18,7 @@ export interface SlideComponentProps {
 }
 
 export const SLIDE_COMPONENTS: React.FC<SlideComponentProps>[] = [
+  Slide00Title,
   Slide01Background,
   Slide02Problem,
   Slide03Solution,

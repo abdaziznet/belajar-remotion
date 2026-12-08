@@ -102,8 +102,17 @@ export const PRESENTATION_CONFIG = {
 
 export const SLIDES_META: SlideMeta[] = [
   {
-    id: 'background',
+    id: 'cover',
     number: '01',
+    eyebrow: 'MENGENAL REMOTION • OPENING',
+    shortTitle: 'Sampul Utama',
+    title: 'From Vibe Coding to Vibe Content — generating content with a framework',
+    durationInFrames: 195, // 6.5s
+    variant: 'story',
+  },
+  {
+    id: 'background',
+    number: '02',
     eyebrow: 'SEMUA BERAWAL DARI SEBUAH KEBUTUHAN',
     shortTitle: 'Latar Belakang',
     title: 'Bagaimana Jika Video Bisa Dibuat Seperti Kita Menulis Kode?',
@@ -112,7 +121,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'problem',
-    number: '02',
+    number: '03',
     eyebrow: 'PRODUKSI VIDEO MENGHADAPI TANTANGAN BARU',
     shortTitle: 'Permasalahan',
     title: 'Semakin Banyak Video, Semakin Kompleks Prosesnya.',
@@ -121,7 +130,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'solution',
-    number: '03',
+    number: '04',
     eyebrow: 'MEMPERKENALKAN REMOTION',
     shortTitle: 'Solusi Remotion',
     title: 'Video Creation Meets React.',
@@ -130,7 +139,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'how-it-works',
-    number: '04',
+    number: '05',
     eyebrow: 'BAGAIMANA REMOTION BEKERJA?',
     shortTitle: 'Cara Kerja',
     title: 'Setiap Frame Dapat Dikendalikan Melalui Kode.',
@@ -139,7 +148,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'features',
-    number: '05',
+    number: '06',
     eyebrow: 'FITUR UTAMA REMOTION',
     shortTitle: 'Fitur Utama',
     title: 'Powerful Features. Unlimited Possibilities.',
@@ -148,7 +157,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'ecosystem',
-    number: '06',
+    number: '07',
     eyebrow: 'EKOSISTEM DAN TOOLS PENDUKUNG',
     shortTitle: 'Ekosistem',
     title: 'Terhubung dengan Ekosistem Teknologi Modern.',
@@ -157,7 +166,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'workflow',
-    number: '07',
+    number: '08',
     eyebrow: 'DARI KODE MENJADI VIDEO',
     shortTitle: 'Code to Video',
     title: 'One Workflow. From Code to Creation.',
@@ -166,7 +175,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'use-cases',
-    number: '08',
+    number: '09',
     eyebrow: 'APA YANG BISA DIBANGUN DENGAN REMOTION?',
     shortTitle: 'Use Cases',
     title: 'From Simple Animations to Automated Video Production.',
@@ -175,7 +184,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'comparison',
-    number: '09',
+    number: '10',
     eyebrow: 'MENGAPA MEMILIH REMOTION?',
     shortTitle: 'Perbandingan',
     title: 'Lebih dari Sekadar Video Editing.',
@@ -184,7 +193,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'closing',
-    number: '10',
+    number: '11',
     eyebrow: 'THINK IN CODE. CREATE IN MOTION.',
     shortTitle: 'Penutup',
     title: 'Saatnya Mengubah Kode Menjadi Kreativitas.',
@@ -193,7 +202,7 @@ export const SLIDES_META: SlideMeta[] = [
   },
   {
     id: 'thank-you',
-    number: '11',
+    number: '12',
     eyebrow: 'APRESIASI & TERIMA KASIH',
     shortTitle: 'Terima Kasih',
     title: 'Terima Kasih Telah Menyimak Presentasi Ini.',

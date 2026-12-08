@@ -37,8 +37,8 @@ Buka URL yang tampil di terminal (default: `http://localhost:5173/`).
 - **Keyboard Shortcuts**:
   - `→` (Arrow Right): Slide berikutnya
   - `←` (Arrow Left): Slide sebelumnya
-  - `Home`: Kembali ke slide pertama (`01 / 11`)
-  - `End`: Langsung ke slide terakhir (`11 / 11`)
+  - `Home`: Kembali ke slide pertama (`01 / 12`)
+  - `End`: Langsung ke slide terakhir (`12 / 12`)
   - `F`: Masuk / keluar dari mode Layar Penuh
   - `O` atau `G`: Buka / tutup **Ringkasan Slide**
   - `Esc`: Tutup **Ringkasan Slide**
@@ -106,12 +106,13 @@ src/
 │   ├── MotionPrimitives.tsx     # Reveal, Floating, AnimatedCounter, MaskReveal
 │   ├── Navigation.tsx           # Floating bottom navigation (Bahasa Indonesia)
 │   ├── ProgressBar.tsx          # Progress bar teratas sinkron dengan slide aktif
-│   ├── SlideOverview.tsx        # Modal Ringkasan Slide (11 slide)
+│   ├── SlideOverview.tsx        # Modal Ringkasan Slide (12 slide)
 │   ├── SlideShell.tsx           # Wrapper responsif (Interactive) & 1080p (Remotion)
 │   ├── SlideTransition.tsx      # Transisi antar-slide pada mode interaktif
+│   ├── VibeToContent3DIcon.tsx  # Ikon 3D Three.js & @remotion/three deterministik
 │   └── TechLogos.tsx            # Ikon SVG Remotion, React, TypeScript
 ├── compositions/
-│   └── RemotionPresentation.tsx # Komposisi TransitionSeries 11 slide
+│   └── RemotionPresentation.tsx # Komposisi TransitionSeries 12 slide
 ├── config/
 │   └── presentation.ts          # Palet warna, font, ukuran, durasi, & metadata slide
 ├── context/
@@ -119,7 +120,8 @@ src/
 ├── hooks/
 │   └── usePresentationNavigation.ts # State navigasi, keyboard, swipe, fullscreen
 ├── slides/
-│   ├── Slide01Background.tsx    # 01 - Latar belakang kebutuhan industri
+│   ├── Slide00Title.tsx         # 01 - Cover: From Vibe Coding to Vibe Content (3D)
+│   ├── Slide01Background.tsx    # 02 - Latar belakang kebutuhan industri
 │   ├── Slide02Problem.tsx       # 02 - Tantangan produksi video konvensional
 │   ├── Slide03Solution.tsx      # 03 - Memperkenalkan Remotion & arsitektur
 │   ├── Slide04HowItWorks.tsx    # 04 - Konsep inti & demo code-to-animation
