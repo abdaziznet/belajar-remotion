@@ -1,0 +1,32 @@
+{
+  "name": "belajar-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern, fluid, animated presentation template built with Remotion",
+  "scripts": {
+    "dev": "remotion studio",
+    "dev:web": "vite",
+    "build": "remotion render Presentation out/presentation.mp4",
+    "build:web": "vite build",
+    "preview:web": "vite preview",
+    "preview:still": "remotion still Presentation out/preview.png --frame=45",
+    "typecheck": "tsc --noEmit",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "@remotion/transitions": "^4.0.549",
+    "lucide-react": "^0.511.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^5.7.0",
+    "vite": "^8.4.1"
+  }
+}

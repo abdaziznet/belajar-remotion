@@ -1,0 +1,165 @@
+@import './grid.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: #080B14;
+  color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Interactive presentation shell */
+.deck-viewport {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  background-color: #080B14;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+.deck-stage-wrapper {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  padding-bottom: 88px;
+}
+
+.deck-slide-frame {
+  width: 100%;
+  min-height: calc(100dvh - 88px);
+  display: flex;
+  flex-direction: column;
+  will-change: opacity, transform;
+}
+
+/* Directional interactive slide transitions (460ms) */
+@keyframes slideEnterFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(36px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes slideEnterFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-36px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes slideEnterFade {
+  from {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.slide-enter-next {
+  animation: slideEnterFromRight 460ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.slide-enter-prev {
+  animation: slideEnterFromLeft 460ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.slide-enter-jump {
+  animation: slideEnterFade 420ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Responsive slide stage inner container */
+.interactive-stage {
+  position: relative;
+  width: 100%;
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 40px 56px 28px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 180ms ease;
+  white-space: nowrap;
+}
+
+.nav-btn:hover:not(:disabled) {
+  background: rgba(124, 92, 252, 0.22);
+  border-color: rgba(124, 92, 252, 0.55);
+  transform: translateY(-1px);
+}
+
+.nav-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.nav-btn-primary {
+  background: linear-gradient(135deg, #7C5CFC 0%, #5B3DF5 100%);
+  border-color: rgba(124, 92, 252, 0.7);
+}
+
+.nav-btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #8D70FF 0%, #6A4DF7 100%);
+  box-shadow: 0 6px 22px rgba(124, 92, 252, 0.38);
+}
+
+@media (max-width: 1080px) {
+  .interactive-stage {
+    padding: 28px 28px 24px;
+  }
+}
+
+@media (max-width: 680px) {
+  .deck-stage-wrapper {
+    padding-bottom: 108px;
+  }
+  .interactive-stage {
+    padding: 20px 16px 20px;
+  }
+  .nav-btn {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
