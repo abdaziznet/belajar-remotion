@@ -1,22 +1,30 @@
-import React, { useRef } from 'react';
+import React, { useMemo, useRef } from 'react';
 import { SLIDES_META } from './config/presentation';
 import { InteractiveMotionProvider } from './context/MotionContext';
 import { usePresentationNavigation } from './hooks/usePresentationNavigation';
 import { SLIDE_COMPONENTS } from './slides';
 import { Navigation } from './components/Navigation';
+import { PresenterWindowView } from './components/PresenterWindowView';
 import { ProgressBar } from './components/ProgressBar';
 import { SlideOverview } from './components/SlideOverview';
 import { SlideTransition } from './components/SlideTransition';
+import { SpeakerNotesPanel } from './components/SpeakerNotesPanel';
 
 export const App: React.FC = () => {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const totalSlides = SLIDE_COMPONENTS.length;
+
+  const isPresenterWindow = useMemo(() => {
+    if (typeof window === 'undefined') return false;
+    return new URLSearchParams(window.location.search).get('presenter') === '1';
+  }, []);
 
   const {
     currentSlide,
     direction,
     isTransitioning,
     isOverviewOpen,
+    isNotesOpen,
     isFullscreen,
     isFullscreenSupported,
     replayToken,
@@ -25,6 +33,9 @@ export const App: React.FC = () => {
     prevSlide,
     toggleOverview,
     closeOverview,
+    toggleNotes,
+    closeNotes,
+    openPresenterWindow,
     toggleFullscreen,
     replaySlide,
     handleTouchStart,
@@ -33,6 +44,17 @@ export const App: React.FC = () => {
     totalSlides,
     containerRef,
   });
+
+  if (isPresenterWindow) {
+    return (
+      <PresenterWindowView
+        currentSlide={currentSlide}
+        totalSlides={totalSlides}
+        onPrev={prevSlide}
+        onNext={nextSlide}
+      />
+    );
+  }
 
   const ActiveSlideComponent = SLIDE_COMPONENTS[currentSlide];
   const activeMeta = SLIDES_META[currentSlide];
@@ -61,6 +83,14 @@ export const App: React.FC = () => {
         </SlideTransition>
       </main>
 
+      <SpeakerNotesPanel
+        isOpen={isNotesOpen}
+        currentSlide={currentSlide}
+        totalSlides={totalSlides}
+        onClose={closeNotes}
+        onOpenPresenterWindow={openPresenterWindow}
+      />
+
       <Navigation
         currentSlide={currentSlide}
         totalSlides={totalSlides}
@@ -68,10 +98,12 @@ export const App: React.FC = () => {
         isLast={currentSlide === totalSlides - 1}
         isFullscreen={isFullscreen}
         isFullscreenSupported={isFullscreenSupported}
+        isNotesOpen={isNotesOpen}
         isTransitioning={isTransitioning}
         onPrev={prevSlide}
         onNext={nextSlide}
         onToggleOverview={toggleOverview}
+        onToggleNotes={toggleNotes}
         onToggleFullscreen={toggleFullscreen}
         onReplay={replaySlide}
       />

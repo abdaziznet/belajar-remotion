@@ -8,14 +8,29 @@ interface UsePresentationNavigationOptions {
   containerRef: React.RefObject<HTMLDivElement | null>;
 }
 
+const SYNC_CHANNEL_NAME = 'remotion-presentation-sync';
+
+function getInitialSlideFromUrl(totalSlides: number): number {
+  if (typeof window === 'undefined') return 0;
+  const params = new URLSearchParams(window.location.search);
+  const raw = Number(params.get('slide'));
+  if (!Number.isNaN(raw) && raw >= 1 && raw <= totalSlides) {
+    return raw - 1;
+  }
+  return 0;
+}
+
 export function usePresentationNavigation({
   totalSlides,
   containerRef,
 }: UsePresentationNavigationOptions) {
-  const [currentSlide, setCurrentSlide] = useState(0);
+  const [currentSlide, setCurrentSlide] = useState(() =>
+    getInitialSlideFromUrl(totalSlides)
+  );
   const [direction, setDirection] = useState<NavigationDirection>('next');
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [isOverviewOpen, setIsOverviewOpen] = useState(false);
+  const [isNotesOpen, setIsNotesOpen] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [replayToken, setReplayToken] = useState(0);
 
@@ -23,6 +38,7 @@ export function usePresentationNavigation({
   const lockTimerRef = useRef<number | null>(null);
   const touchStartXRef = useRef<number | null>(null);
   const touchStartYRef = useRef<number | null>(null);
+  const channelRef = useRef<BroadcastChannel | null>(null);
 
   const lockTransition = useCallback(() => {
     transitionLockRef.current = true;
@@ -36,8 +52,20 @@ export function usePresentationNavigation({
     }, PRESENTATION_CONFIG.interactiveTransitionMs);
   }, []);
 
+  const broadcastSlide = useCallback((slideIndex: number) => {
+    try {
+      channelRef.current?.postMessage({ type: 'SLIDE_CHANGE', slideIndex });
+    } catch {
+      // Ignore BroadcastChannel errors in restricted contexts
+    }
+  }, []);
+
   const goToSlide = useCallback(
-    (targetIndex: number, forcedDirection?: NavigationDirection) => {
+    (
+      targetIndex: number,
+      forcedDirection?: NavigationDirection,
+      skipBroadcast = false
+    ) => {
       if (transitionLockRef.current) return;
       const clamped = Math.max(0, Math.min(totalSlides - 1, targetIndex));
       if (clamped === currentSlide) {
@@ -52,9 +80,41 @@ export function usePresentationNavigation({
       setDirection(nextDir);
       setCurrentSlide(clamped);
       setIsOverviewOpen(false);
+      if (!skipBroadcast) {
+        broadcastSlide(clamped);
+      }
     },
-    [currentSlide, lockTransition, totalSlides]
+    [broadcastSlide, currentSlide, lockTransition, totalSlides]
   );
+
+  // Real-time sync between main presentation and popout Presenter View window
+  useEffect(() => {
+    if (typeof window === 'undefined' || typeof BroadcastChannel === 'undefined') {
+      return;
+    }
+
+    const channel = new BroadcastChannel(SYNC_CHANNEL_NAME);
+    channelRef.current = channel;
+
+    channel.onmessage = (event: MessageEvent) => {
+      const payload = event.data as { type?: string; slideIndex?: number } | null;
+      if (
+        payload?.type === 'SLIDE_CHANGE' &&
+        typeof payload.slideIndex === 'number'
+      ) {
+        const clamped = Math.max(0, Math.min(totalSlides - 1, payload.slideIndex));
+        if (clamped !== currentSlide) {
+          setDirection(clamped > currentSlide ? 'next' : 'prev');
+          setCurrentSlide(clamped);
+        }
+      }
+    };
+
+    return () => {
+      channel.close();
+      channelRef.current = null;
+    };
+  }, [currentSlide, totalSlides]);
 
   const nextSlide = useCallback(() => {
     if (currentSlide < totalSlides - 1) {
@@ -83,6 +143,25 @@ export function usePresentationNavigation({
   const closeOverview = useCallback(() => {
     setIsOverviewOpen(false);
   }, []);
+
+  const toggleNotes = useCallback(() => {
+    setIsNotesOpen((prev) => !prev);
+  }, []);
+
+  const closeNotes = useCallback(() => {
+    setIsNotesOpen(false);
+  }, []);
+
+  const openPresenterWindow = useCallback(() => {
+    const url = new URL(window.location.href);
+    url.searchParams.set('presenter', '1');
+    url.searchParams.set('slide', String(currentSlide + 1));
+    window.open(
+      url.toString(),
+      'remotion-presenter-view',
+      'width=1120,height=780,menubar=no,toolbar=no,location=no'
+    );
+  }, [currentSlide]);
 
   const replaySlide = useCallback(() => {
     setReplayToken((t) => t + 1);
@@ -134,10 +213,17 @@ export function usePresentationNavigation({
         return;
       }
 
-      if (event.key === 'Escape' && isOverviewOpen) {
-        event.preventDefault();
-        closeOverview();
-        return;
+      if (event.key === 'Escape') {
+        if (isOverviewOpen) {
+          event.preventDefault();
+          closeOverview();
+          return;
+        }
+        if (isNotesOpen) {
+          event.preventDefault();
+          closeNotes();
+          return;
+        }
       }
 
       if (event.key === 'ArrowRight') {
@@ -155,7 +241,15 @@ export function usePresentationNavigation({
       } else if (event.key === 'f' || event.key === 'F') {
         event.preventDefault();
         void toggleFullscreen();
-      } else if (event.key === 'o' || event.key === 'O' || event.key === 'g' || event.key === 'G') {
+      } else if (event.key === 'n' || event.key === 'N') {
+        event.preventDefault();
+        toggleNotes();
+      } else if (
+        event.key === 'o' ||
+        event.key === 'O' ||
+        event.key === 'g' ||
+        event.key === 'G'
+      ) {
         event.preventDefault();
         toggleOverview();
       }
@@ -166,13 +260,16 @@ export function usePresentationNavigation({
       window.removeEventListener('keydown', onKeyDown);
     };
   }, [
+    closeNotes,
     closeOverview,
     firstSlide,
+    isNotesOpen,
     isOverviewOpen,
     lastSlide,
     nextSlide,
     prevSlide,
     toggleFullscreen,
+    toggleNotes,
     toggleOverview,
   ]);
 
@@ -198,7 +295,6 @@ export function usePresentationNavigation({
       touchStartXRef.current = null;
       touchStartYRef.current = null;
 
-      // Require clear horizontal swipe
       if (Math.abs(dx) > 54 && Math.abs(dx) > Math.abs(dy) * 1.3) {
         if (dx < 0) {
           nextSlide();
@@ -222,6 +318,7 @@ export function usePresentationNavigation({
     direction,
     isTransitioning,
     isOverviewOpen,
+    isNotesOpen,
     isFullscreen,
     isFullscreenSupported,
     replayToken,
@@ -232,6 +329,9 @@ export function usePresentationNavigation({
     lastSlide,
     toggleOverview,
     closeOverview,
+    toggleNotes,
+    closeNotes,
+    openPresenterWindow,
     toggleFullscreen,
     replaySlide,
     handleTouchStart,

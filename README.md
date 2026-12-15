@@ -40,6 +40,7 @@ Buka URL yang tampil di terminal (default: `http://localhost:5173/`).
   - `Home`: Kembali ke slide pertama (`01 / 12`)
   - `End`: Langsung ke slide terakhir (`12 / 12`)
   - `F`: Masuk / keluar dari mode Layar Penuh
+  - `N`: Buka / tutup panel **Catatan Pembicara** (*Speaker Notes*)
   - `O` atau `G`: Buka / tutup **Ringkasan Slide**
   - `Esc`: Tutup **Ringkasan Slide**
 - **Touch / Mobile**: Mendukung geser (swipe) horizontal kiri/kanan.
@@ -105,18 +106,23 @@ src/
 │   ├── MotionBackground.tsx     # Background gradien & grid animatif
 │   ├── MotionPrimitives.tsx     # Reveal, Floating, AnimatedCounter, MaskReveal
 │   ├── Navigation.tsx           # Floating bottom navigation (Bahasa Indonesia)
+│   ├── PresenterWindowView.tsx  # Tampilan Presenter View sinkron di jendela terpisah
 │   ├── ProgressBar.tsx          # Progress bar teratas sinkron dengan slide aktif
 │   ├── SlideOverview.tsx        # Modal Ringkasan Slide (12 slide)
 │   ├── SlideShell.tsx           # Wrapper responsif (Interactive) & 1080p (Remotion)
 │   ├── SlideTransition.tsx      # Transisi antar-slide pada mode interaktif
+│   ├── SpeakerNotesPanel.tsx    # Panel catatan pembicara (shortcut N)
 │   ├── VibeToContent3DIcon.tsx  # Ikon 3D Three.js & @remotion/three deterministik
 │   └── TechLogos.tsx            # Ikon SVG Remotion, React, TypeScript
 ├── compositions/
-│   └── RemotionPresentation.tsx # Komposisi TransitionSeries 12 slide
+│   └── RemotionPresentation.tsx # Komposisi TransitionSeries 12 slide (+ Audio MP4)
 ├── config/
-│   └── presentation.ts          # Palet warna, font, ukuran, durasi, & metadata slide
+│   ├── presentation.ts          # Palet warna, font, ukuran, durasi, & metadata slide
+│   └── voiceover.ts             # Konfigurasi voice-over khusus render video MP4
 ├── context/
 │   └── MotionContext.tsx        # Bridge frame clock (Remotion vs Interactive rAF)
+├── data/
+│   └── speakerNotes.ts          # Data naskah pembicara & cue per slide (01–12)
 ├── hooks/
 │   └── usePresentationNavigation.ts # State navigasi, keyboard, swipe, fullscreen
 ├── slides/
@@ -152,6 +158,17 @@ Buka `src/config/presentation.ts`:
 - **`PRESENTATION_CONFIG`**: Ubah `fps`, `width`, `height`, `transitionDurationInFrames`, atau `interactiveTransitionMs`.
 - **`COLORS` & `FONTS`**: Sesuaikan palet warna (`#080B14`, `#7C5CFC`, `#00D4FF`, `#A3FFCB`, dll.) dan font (`Inter`, `Manrope`, `JetBrains Mono`).
 - **`SLIDES_META`**: Ubah judul, *eyebrow*, atau `durationInFrames` masing-masing slide. Total frame pada `TOTAL_REMOTION_FRAMES` otomatis terhitung ulang mengikuti perubahan durasi slide.
+
+---
+
+## Naskah Pembawa Presentasi & Voice-Over MP4
+
+- **Naskah Lengkap**: Lihat [PRESENTER_SCRIPT.md](PRESENTER_SCRIPT.md) untuk skrip siap baca per slide (`01`–`12`), kalimat jembatan, istilah penting, serta perkiraan waktu bicara.
+- **Speaker Notes di Browser**: Tekan **`N`** atau klik tombol **Catatan** pada bar navigasi. Gunakan tombol **Presenter View** di panel catatan (atau buka `?presenter=1`) untuk tampilan pembicara di jendela/monitor terpisah yang sinkron otomatis.
+- **Voice-Over Khusus Video MP4**:
+  1. Siapkan file audio per slide di `public/audio/slide-01.mp3` s.d. `public/audio/slide-12.mp3`.
+  2. Ubah `enabled: true` pada `VOICEOVER_CONFIG` di `src/config/voiceover.ts`.
+  3. Jalankan `pnpm build` — durasi tiap slide dan `<Audio>` dari `@remotion/media` otomatis dihitung lewat `mediabunny` + `calculateMetadata` dan hanya aktif pada hasil video MP4.
 
 ---
 

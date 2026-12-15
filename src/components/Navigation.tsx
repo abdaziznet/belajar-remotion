@@ -2,6 +2,7 @@ import React from 'react';
 import {
   ChevronLeft,
   ChevronRight,
+  FileText,
   LayoutGrid,
   Maximize2,
   Minimize2,
@@ -16,10 +17,12 @@ interface NavigationProps {
   isLast: boolean;
   isFullscreen: boolean;
   isFullscreenSupported: boolean;
+  isNotesOpen: boolean;
   isTransitioning: boolean;
   onPrev: () => void;
   onNext: () => void;
   onToggleOverview: () => void;
+  onToggleNotes: () => void;
   onToggleFullscreen: () => void;
   onReplay: () => void;
 }
@@ -31,10 +34,12 @@ export const Navigation: React.FC<NavigationProps> = ({
   isLast,
   isFullscreen,
   isFullscreenSupported,
+  isNotesOpen,
   isTransitioning,
   onPrev,
   onNext,
   onToggleOverview,
+  onToggleNotes,
   onToggleFullscreen,
   onReplay,
 }) => {
@@ -49,7 +54,7 @@ export const Navigation: React.FC<NavigationProps> = ({
         bottom: 16,
         left: '50%',
         transform: 'translateX(-50%)',
-        width: 'min(96vw, 960px)',
+        width: 'min(96vw, 1020px)',
         zIndex: 50,
         display: 'flex',
         flexDirection: 'column',
@@ -73,7 +78,7 @@ export const Navigation: React.FC<NavigationProps> = ({
           boxShadow: '0 18px 46px rgba(0, 0, 0, 0.55)',
         }}
       >
-        {/* Left: Overview & Replay */}
+        {/* Left: Overview, Notes & Replay */}
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           <button
             type="button"
@@ -84,6 +89,27 @@ export const Navigation: React.FC<NavigationProps> = ({
           >
             <LayoutGrid size={15} />
             <span className="hide-mobile">Ringkasan Slide</span>
+          </button>
+
+          <button
+            type="button"
+            className="nav-btn"
+            onClick={onToggleNotes}
+            title="Catatan Pembicara (N)"
+            aria-label="Catatan Pembicara"
+            aria-pressed={isNotesOpen}
+            style={
+              isNotesOpen
+                ? {
+                    backgroundColor: COLORS.accents.violet.soft,
+                    borderColor: COLORS.primaryAccent,
+                    color: COLORS.accents.violet.text,
+                  }
+                : undefined
+            }
+          >
+            <FileText size={15} />
+            <span className="hide-mobile">Catatan</span>
           </button>
 
           <button
@@ -169,7 +195,7 @@ export const Navigation: React.FC<NavigationProps> = ({
           letterSpacing: '0.03em',
         }}
       >
-        ← Sebelumnya | Berikutnya → | F Layar Penuh
+        ← Sebelumnya | Berikutnya → | N Catatan | F Layar Penuh
       </div>
     </nav>
   );

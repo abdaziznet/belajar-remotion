@@ -21,7 +21,7 @@ const mono = loadJetBrainsMono('normal', {
 
 const notoJP = loadNotoSansJP('normal', {
   weights: ['700'],
-  ignoreTooManyRequestsWarning: true,
+  subsets: ['[113]', '[117]', '[118]', '[119]'] as unknown as Array<'japanese'>,
 });
 
 const notoArabic = loadNotoSansArabic('normal', {
