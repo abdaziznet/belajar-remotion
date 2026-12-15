@@ -1,4 +1,4 @@
-import { ALL_FORMATS, Input, UrlSource } from 'mediabunny';
+import { ALL_FORMATS, Input, UrlSource } from "mediabunny";
 
 export interface VoiceOverConfig {
   /**
@@ -16,22 +16,22 @@ export interface VoiceOverConfig {
 }
 
 export const VOICEOVER_CONFIG: VoiceOverConfig = {
-  enabled: false,
+  enabled: true,
   volume: 1,
   paddingFramesAfterAudio: 18,
   tracks: {
-    cover: 'audio/slide-01.mp3',
-    background: 'audio/slide-02.mp3',
-    problem: 'audio/slide-03.mp3',
-    solution: 'audio/slide-04.mp3',
-    'how-it-works': 'audio/slide-05.mp3',
-    features: 'audio/slide-06.mp3',
-    ecosystem: 'audio/slide-07.mp3',
-    workflow: 'audio/slide-08.mp3',
-    'use-cases': 'audio/slide-09.mp3',
-    comparison: 'audio/slide-10.mp3',
-    closing: 'audio/slide-11.mp3',
-    'thank-you': 'audio/slide-12.mp3',
+    cover: "audio/slide-01.mp3",
+    background: "audio/slide-02.mp3",
+    problem: "audio/slide-03.mp3",
+    solution: "audio/slide-04.mp3",
+    "how-it-works": "audio/slide-05.mp3",
+    features: "audio/slide-06.mp3",
+    ecosystem: "audio/slide-07.mp3",
+    workflow: "audio/slide-08.mp3",
+    "use-cases": "audio/slide-09.mp3",
+    comparison: "audio/slide-10.mp3",
+    closing: "audio/slide-11.mp3",
+    "thank-you": "audio/slide-12.mp3",
   },
 };
 
