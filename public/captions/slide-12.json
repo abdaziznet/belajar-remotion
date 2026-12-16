@@ -1,0 +1,247 @@
+[
+  {
+    "text": "Terima",
+    "startMs": 0,
+    "endMs": 461,
+    "timestampMs": 231,
+    "confidence": 1
+  },
+  {
+    "text": " kasih",
+    "startMs": 461,
+    "endMs": 845,
+    "timestampMs": 653,
+    "confidence": 1
+  },
+  {
+    "text": " banyak",
+    "startMs": 845,
+    "endMs": 1306,
+    "timestampMs": 1076,
+    "confidence": 1
+  },
+  {
+    "text": " atas",
+    "startMs": 1306,
+    "endMs": 1613,
+    "timestampMs": 1460,
+    "confidence": 1
+  },
+  {
+    "text": " waktu",
+    "startMs": 1613,
+    "endMs": 1997,
+    "timestampMs": 1805,
+    "confidence": 1
+  },
+  {
+    "text": " dan",
+    "startMs": 1997,
+    "endMs": 2228,
+    "timestampMs": 2113,
+    "confidence": 1
+  },
+  {
+    "text": " perhatian",
+    "startMs": 2228,
+    "endMs": 2920,
+    "timestampMs": 2574,
+    "confidence": 1
+  },
+  {
+    "text": " Anda",
+    "startMs": 2920,
+    "endMs": 3227,
+    "timestampMs": 3074,
+    "confidence": 1
+  },
+  {
+    "text": " selama",
+    "startMs": 3227,
+    "endMs": 3688,
+    "timestampMs": 3458,
+    "confidence": 1
+  },
+  {
+    "text": " menyimak",
+    "startMs": 3688,
+    "endMs": 4303,
+    "timestampMs": 3996,
+    "confidence": 1
+  },
+  {
+    "text": " presentasi",
+    "startMs": 4303,
+    "endMs": 5072,
+    "timestampMs": 4688,
+    "confidence": 1
+  },
+  {
+    "text": " ini.",
+    "startMs": 5072,
+    "endMs": 5441,
+    "timestampMs": 5257,
+    "confidence": 1
+  },
+  {
+    "text": " Terima",
+    "startMs": 5441,
+    "endMs": 5902,
+    "timestampMs": 5672,
+    "confidence": 1
+  },
+  {
+    "text": " kasih,",
+    "startMs": 5902,
+    "endMs": 6425,
+    "timestampMs": 6164,
+    "confidence": 1
+  },
+  {
+    "text": " Arigatou",
+    "startMs": 6425,
+    "endMs": 7040,
+    "timestampMs": 6733,
+    "confidence": 1
+  },
+  {
+    "text": " Gozaimasu,",
+    "startMs": 7040,
+    "endMs": 7870,
+    "timestampMs": 7455,
+    "confidence": 1
+  },
+  {
+    "text": " Syukran",
+    "startMs": 7870,
+    "endMs": 8408,
+    "timestampMs": 8139,
+    "confidence": 1
+  },
+  {
+    "text": " Katsiron.",
+    "startMs": 8408,
+    "endMs": 9161,
+    "timestampMs": 8785,
+    "confidence": 1
+  },
+  {
+    "text": " Semoga",
+    "startMs": 9161,
+    "endMs": 9622,
+    "timestampMs": 9392,
+    "confidence": 1
+  },
+  {
+    "text": " materi",
+    "startMs": 9622,
+    "endMs": 10083,
+    "timestampMs": 9853,
+    "confidence": 1
+  },
+  {
+    "text": " ini",
+    "startMs": 10083,
+    "endMs": 10314,
+    "timestampMs": 10199,
+    "confidence": 1
+  },
+  {
+    "text": " menginspirasi",
+    "startMs": 10314,
+    "endMs": 11313,
+    "timestampMs": 10814,
+    "confidence": 1
+  },
+  {
+    "text": " Anda",
+    "startMs": 11313,
+    "endMs": 11620,
+    "timestampMs": 11467,
+    "confidence": 1
+  },
+  {
+    "text": " untuk",
+    "startMs": 11620,
+    "endMs": 12004,
+    "timestampMs": 11812,
+    "confidence": 1
+  },
+  {
+    "text": " mulai",
+    "startMs": 12004,
+    "endMs": 12388,
+    "timestampMs": 12196,
+    "confidence": 1
+  },
+  {
+    "text": " mengubah",
+    "startMs": 12388,
+    "endMs": 13003,
+    "timestampMs": 12696,
+    "confidence": 1
+  },
+  {
+    "text": " kode",
+    "startMs": 13003,
+    "endMs": 13310,
+    "timestampMs": 13157,
+    "confidence": 1
+  },
+  {
+    "text": " menjadi",
+    "startMs": 13310,
+    "endMs": 13848,
+    "timestampMs": 13579,
+    "confidence": 1
+  },
+  {
+    "text": " karya",
+    "startMs": 13848,
+    "endMs": 14232,
+    "timestampMs": 14040,
+    "confidence": 1
+  },
+  {
+    "text": " visual",
+    "startMs": 14232,
+    "endMs": 14693,
+    "timestampMs": 14463,
+    "confidence": 1
+  },
+  {
+    "text": " yang",
+    "startMs": 14693,
+    "endMs": 15000,
+    "timestampMs": 14847,
+    "confidence": 1
+  },
+  {
+    "text": " luar",
+    "startMs": 15000,
+    "endMs": 15307,
+    "timestampMs": 15154,
+    "confidence": 1
+  },
+  {
+    "text": " biasa.",
+    "startMs": 15307,
+    "endMs": 15830,
+    "timestampMs": 15569,
+    "confidence": 1
+  },
+  {
+    "text": " Sampai",
+    "startMs": 15830,
+    "endMs": 16291,
+    "timestampMs": 16061,
+    "confidence": 1
+  },
+  {
+    "text": " jumpa!",
+    "startMs": 16291,
+    "endMs": 16817,
+    "timestampMs": 16554,
+    "confidence": 1
+  }
+]

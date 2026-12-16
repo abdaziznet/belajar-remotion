@@ -1,0 +1,464 @@
+[
+  {
+    "text": "Ini",
+    "startMs": 0,
+    "endMs": 231,
+    "timestampMs": 116,
+    "confidence": 1
+  },
+  {
+    "text": " adalah",
+    "startMs": 231,
+    "endMs": 693,
+    "timestampMs": 462,
+    "confidence": 1
+  },
+  {
+    "text": " delapan",
+    "startMs": 693,
+    "endMs": 1232,
+    "timestampMs": 963,
+    "confidence": 1
+  },
+  {
+    "text": " fitur",
+    "startMs": 1232,
+    "endMs": 1617,
+    "timestampMs": 1425,
+    "confidence": 1
+  },
+  {
+    "text": " utama",
+    "startMs": 1617,
+    "endMs": 2002,
+    "timestampMs": 1810,
+    "confidence": 1
+  },
+  {
+    "text": " yang",
+    "startMs": 2002,
+    "endMs": 2310,
+    "timestampMs": 2156,
+    "confidence": 1
+  },
+  {
+    "text": " menjadi",
+    "startMs": 2310,
+    "endMs": 2849,
+    "timestampMs": 2580,
+    "confidence": 1
+  },
+  {
+    "text": " kekuatan",
+    "startMs": 2849,
+    "endMs": 3465,
+    "timestampMs": 3157,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion.",
+    "startMs": 3465,
+    "endMs": 4219,
+    "timestampMs": 3842,
+    "confidence": 1
+  },
+  {
+    "text": " Mulai",
+    "startMs": 4219,
+    "endMs": 4604,
+    "timestampMs": 4412,
+    "confidence": 1
+  },
+  {
+    "text": " dari",
+    "startMs": 4604,
+    "endMs": 4912,
+    "timestampMs": 4758,
+    "confidence": 1
+  },
+  {
+    "text": " pembuatan",
+    "startMs": 4912,
+    "endMs": 5605,
+    "timestampMs": 5259,
+    "confidence": 1
+  },
+  {
+    "text": " video",
+    "startMs": 5605,
+    "endMs": 5990,
+    "timestampMs": 5798,
+    "confidence": 1
+  },
+  {
+    "text": " berbasis",
+    "startMs": 5990,
+    "endMs": 6606,
+    "timestampMs": 6298,
+    "confidence": 1
+  },
+  {
+    "text": " React",
+    "startMs": 6606,
+    "endMs": 6991,
+    "timestampMs": 6799,
+    "confidence": 1
+  },
+  {
+    "text": " Components,",
+    "startMs": 6991,
+    "endMs": 7899,
+    "timestampMs": 7445,
+    "confidence": 1
+  },
+  {
+    "text": " dukungan",
+    "startMs": 7899,
+    "endMs": 8515,
+    "timestampMs": 8207,
+    "confidence": 1
+  },
+  {
+    "text": " Dynamic",
+    "startMs": 8515,
+    "endMs": 9054,
+    "timestampMs": 8785,
+    "confidence": 1
+  },
+  {
+    "text": " Content",
+    "startMs": 9054,
+    "endMs": 9593,
+    "timestampMs": 9324,
+    "confidence": 1
+  },
+  {
+    "text": " dari",
+    "startMs": 9593,
+    "endMs": 9901,
+    "timestampMs": 9747,
+    "confidence": 1
+  },
+  {
+    "text": " data",
+    "startMs": 9901,
+    "endMs": 10209,
+    "timestampMs": 10055,
+    "confidence": 1
+  },
+  {
+    "text": " langsung,",
+    "startMs": 10209,
+    "endMs": 10963,
+    "timestampMs": 10586,
+    "confidence": 1
+  },
+  {
+    "text": " komponen",
+    "startMs": 10963,
+    "endMs": 11579,
+    "timestampMs": 11271,
+    "confidence": 1
+  },
+  {
+    "text": " yang",
+    "startMs": 11579,
+    "endMs": 11887,
+    "timestampMs": 11733,
+    "confidence": 1
+  },
+  {
+    "text": " Reusable",
+    "startMs": 11887,
+    "endMs": 12503,
+    "timestampMs": 12195,
+    "confidence": 1
+  },
+  {
+    "text": " di",
+    "startMs": 12503,
+    "endMs": 12657,
+    "timestampMs": 12580,
+    "confidence": 1
+  },
+  {
+    "text": " banyak",
+    "startMs": 12657,
+    "endMs": 13119,
+    "timestampMs": 12888,
+    "confidence": 1
+  },
+  {
+    "text": " proyek,",
+    "startMs": 13119,
+    "endMs": 13717,
+    "timestampMs": 13418,
+    "confidence": 1
+  },
+  {
+    "text": " hingga",
+    "startMs": 14044,
+    "endMs": 14473,
+    "timestampMs": 14259,
+    "confidence": 1
+  },
+  {
+    "text": " Frame-perfect",
+    "startMs": 14473,
+    "endMs": 15402,
+    "timestampMs": 14938,
+    "confidence": 1
+  },
+  {
+    "text": " Animation.",
+    "startMs": 15402,
+    "endMs": 16174,
+    "timestampMs": 15788,
+    "confidence": 1
+  },
+  {
+    "text": " Selain",
+    "startMs": 16174,
+    "endMs": 16603,
+    "timestampMs": 16389,
+    "confidence": 1
+  },
+  {
+    "text": " itu,",
+    "startMs": 16603,
+    "endMs": 16946,
+    "timestampMs": 16775,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 16946,
+    "endMs": 17518,
+    "timestampMs": 17232,
+    "confidence": 1
+  },
+  {
+    "text": " mendukung",
+    "startMs": 17518,
+    "endMs": 18161,
+    "timestampMs": 17840,
+    "confidence": 1
+  },
+  {
+    "text": " Audio",
+    "startMs": 18161,
+    "endMs": 18518,
+    "timestampMs": 18340,
+    "confidence": 1
+  },
+  {
+    "text": " dan",
+    "startMs": 18518,
+    "endMs": 18732,
+    "timestampMs": 18625,
+    "confidence": 1
+  },
+  {
+    "text": " Video",
+    "startMs": 18732,
+    "endMs": 19089,
+    "timestampMs": 18911,
+    "confidence": 1
+  },
+  {
+    "text": " Composition,",
+    "startMs": 19089,
+    "endMs": 20004,
+    "timestampMs": 19547,
+    "confidence": 1
+  },
+  {
+    "text": " Custom",
+    "startMs": 20004,
+    "endMs": 20433,
+    "timestampMs": 20219,
+    "confidence": 1
+  },
+  {
+    "text": " Motion",
+    "startMs": 20433,
+    "endMs": 20862,
+    "timestampMs": 20648,
+    "confidence": 1
+  },
+  {
+    "text": " Graphics,",
+    "startMs": 20862,
+    "endMs": 21562,
+    "timestampMs": 21212,
+    "confidence": 1
+  },
+  {
+    "text": " serta",
+    "startMs": 21562,
+    "endMs": 21919,
+    "timestampMs": 21741,
+    "confidence": 1
+  },
+  {
+    "text": " Programmatic",
+    "startMs": 21919,
+    "endMs": 22776,
+    "timestampMs": 22348,
+    "confidence": 1
+  },
+  {
+    "text": " Rendering",
+    "startMs": 22776,
+    "endMs": 23419,
+    "timestampMs": 23098,
+    "confidence": 1
+  },
+  {
+    "text": " untuk",
+    "startMs": 23419,
+    "endMs": 23776,
+    "timestampMs": 23598,
+    "confidence": 1
+  },
+  {
+    "text": " Scalable",
+    "startMs": 23776,
+    "endMs": 24348,
+    "timestampMs": 24062,
+    "confidence": 1
+  },
+  {
+    "text": " Video",
+    "startMs": 24348,
+    "endMs": 24705,
+    "timestampMs": 24527,
+    "confidence": 1
+  },
+  {
+    "text": " Production",
+    "startMs": 24705,
+    "endMs": 25420,
+    "timestampMs": 25063,
+    "confidence": 1
+  },
+  {
+    "text": " hingga",
+    "startMs": 25420,
+    "endMs": 25849,
+    "timestampMs": 25635,
+    "confidence": 1
+  },
+  {
+    "text": " ribuan",
+    "startMs": 25849,
+    "endMs": 26278,
+    "timestampMs": 26064,
+    "confidence": 1
+  },
+  {
+    "text": " video.",
+    "startMs": 26278,
+    "endMs": 26763,
+    "timestampMs": 26521,
+    "confidence": 1
+  },
+  {
+    "text": " Menariknya,",
+    "startMs": 27665,
+    "endMs": 28316,
+    "timestampMs": 27991,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 28572,
+    "endMs": 29162,
+    "timestampMs": 28867,
+    "confidence": 1
+  },
+  {
+    "text": " tidak",
+    "startMs": 29162,
+    "endMs": 29531,
+    "timestampMs": 29347,
+    "confidence": 1
+  },
+  {
+    "text": " bekerja",
+    "startMs": 29531,
+    "endMs": 30047,
+    "timestampMs": 29789,
+    "confidence": 1
+  },
+  {
+    "text": " sendirian,",
+    "startMs": 30047,
+    "endMs": 30843,
+    "timestampMs": 30445,
+    "confidence": 1
+  },
+  {
+    "text": " karena",
+    "startMs": 30843,
+    "endMs": 31285,
+    "timestampMs": 31064,
+    "confidence": 1
+  },
+  {
+    "text": " ia",
+    "startMs": 31285,
+    "endMs": 31432,
+    "timestampMs": 31359,
+    "confidence": 1
+  },
+  {
+    "text": " terhubung",
+    "startMs": 31432,
+    "endMs": 32095,
+    "timestampMs": 31764,
+    "confidence": 1
+  },
+  {
+    "text": " langsung",
+    "startMs": 32095,
+    "endMs": 32685,
+    "timestampMs": 32390,
+    "confidence": 1
+  },
+  {
+    "text": " dengan",
+    "startMs": 32685,
+    "endMs": 33127,
+    "timestampMs": 32906,
+    "confidence": 1
+  },
+  {
+    "text": " ekosistem",
+    "startMs": 33127,
+    "endMs": 33790,
+    "timestampMs": 33459,
+    "confidence": 1
+  },
+  {
+    "text": " teknologi",
+    "startMs": 33790,
+    "endMs": 34453,
+    "timestampMs": 34122,
+    "confidence": 1
+  },
+  {
+    "text": " web",
+    "startMs": 34453,
+    "endMs": 34674,
+    "timestampMs": 34564,
+    "confidence": 1
+  },
+  {
+    "text": " modern.",
+    "startMs": 34674,
+    "endMs": 35251,
+    "timestampMs": 34963,
+    "confidence": 1
+  }
+]

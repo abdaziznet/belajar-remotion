@@ -1,0 +1,380 @@
+[
+  {
+    "text": "Think",
+    "startMs": 0,
+    "endMs": 375,
+    "timestampMs": 188,
+    "confidence": 1
+  },
+  {
+    "text": " in",
+    "startMs": 375,
+    "endMs": 525,
+    "timestampMs": 450,
+    "confidence": 1
+  },
+  {
+    "text": " Code.",
+    "startMs": 525,
+    "endMs": 961,
+    "timestampMs": 743,
+    "confidence": 1
+  },
+  {
+    "text": " Create",
+    "startMs": 961,
+    "endMs": 1412,
+    "timestampMs": 1187,
+    "confidence": 1
+  },
+  {
+    "text": " in",
+    "startMs": 1412,
+    "endMs": 1562,
+    "timestampMs": 1487,
+    "confidence": 1
+  },
+  {
+    "text": " Motion.",
+    "startMs": 1562,
+    "endMs": 2148,
+    "timestampMs": 1855,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 2148,
+    "endMs": 2749,
+    "timestampMs": 2449,
+    "confidence": 1
+  },
+  {
+    "text": " membuka",
+    "startMs": 2749,
+    "endMs": 3275,
+    "timestampMs": 3012,
+    "confidence": 1
+  },
+  {
+    "text": " pendekatan",
+    "startMs": 3275,
+    "endMs": 4026,
+    "timestampMs": 3651,
+    "confidence": 1
+  },
+  {
+    "text": " baru",
+    "startMs": 4026,
+    "endMs": 4326,
+    "timestampMs": 4176,
+    "confidence": 1
+  },
+  {
+    "text": " dengan",
+    "startMs": 4326,
+    "endMs": 4777,
+    "timestampMs": 4552,
+    "confidence": 1
+  },
+  {
+    "text": " menggabungkan",
+    "startMs": 4777,
+    "endMs": 5753,
+    "timestampMs": 5265,
+    "confidence": 1
+  },
+  {
+    "text": " kekuatan",
+    "startMs": 5753,
+    "endMs": 6354,
+    "timestampMs": 6054,
+    "confidence": 1
+  },
+  {
+    "text": " React,",
+    "startMs": 6354,
+    "endMs": 6865,
+    "timestampMs": 6610,
+    "confidence": 1
+  },
+  {
+    "text": " programming,",
+    "startMs": 6865,
+    "endMs": 7826,
+    "timestampMs": 7346,
+    "confidence": 1
+  },
+  {
+    "text": " dan",
+    "startMs": 7826,
+    "endMs": 8051,
+    "timestampMs": 7939,
+    "confidence": 1
+  },
+  {
+    "text": " Motion",
+    "startMs": 8051,
+    "endMs": 8502,
+    "timestampMs": 8277,
+    "confidence": 1
+  },
+  {
+    "text": " Graphics.",
+    "startMs": 8502,
+    "endMs": 9238,
+    "timestampMs": 8870,
+    "confidence": 1
+  },
+  {
+    "text": " Dari",
+    "startMs": 9238,
+    "endMs": 9538,
+    "timestampMs": 9388,
+    "confidence": 1
+  },
+  {
+    "text": " konten",
+    "startMs": 9538,
+    "endMs": 9989,
+    "timestampMs": 9764,
+    "confidence": 1
+  },
+  {
+    "text": " sederhana",
+    "startMs": 9989,
+    "endMs": 10665,
+    "timestampMs": 10327,
+    "confidence": 1
+  },
+  {
+    "text": " hingga",
+    "startMs": 10665,
+    "endMs": 11116,
+    "timestampMs": 10891,
+    "confidence": 1
+  },
+  {
+    "text": " automated",
+    "startMs": 11116,
+    "endMs": 11792,
+    "timestampMs": 11454,
+    "confidence": 1
+  },
+  {
+    "text": " video",
+    "startMs": 11792,
+    "endMs": 12167,
+    "timestampMs": 11980,
+    "confidence": 1
+  },
+  {
+    "text": " production,",
+    "startMs": 12167,
+    "endMs": 13053,
+    "timestampMs": 12610,
+    "confidence": 1
+  },
+  {
+    "text": " semuanya",
+    "startMs": 13053,
+    "endMs": 13654,
+    "timestampMs": 13354,
+    "confidence": 1
+  },
+  {
+    "text": " dapat",
+    "startMs": 13654,
+    "endMs": 14029,
+    "timestampMs": 13842,
+    "confidence": 1
+  },
+  {
+    "text": " dibangun",
+    "startMs": 14029,
+    "endMs": 14630,
+    "timestampMs": 14330,
+    "confidence": 1
+  },
+  {
+    "text": " melalui",
+    "startMs": 14630,
+    "endMs": 15156,
+    "timestampMs": 14893,
+    "confidence": 1
+  },
+  {
+    "text": " kode.",
+    "startMs": 15156,
+    "endMs": 15589,
+    "timestampMs": 15373,
+    "confidence": 1
+  },
+  {
+    "text": " Jika",
+    "startMs": 15820,
+    "endMs": 16135,
+    "timestampMs": 15978,
+    "confidence": 1
+  },
+  {
+    "text": " Anda",
+    "startMs": 16135,
+    "endMs": 16450,
+    "timestampMs": 16293,
+    "confidence": 1
+  },
+  {
+    "text": " tertarik",
+    "startMs": 16450,
+    "endMs": 17080,
+    "timestampMs": 16765,
+    "confidence": 1
+  },
+  {
+    "text": " mencoba,",
+    "startMs": 17080,
+    "endMs": 17773,
+    "timestampMs": 17427,
+    "confidence": 1
+  },
+  {
+    "text": " langsung",
+    "startMs": 17773,
+    "endMs": 18403,
+    "timestampMs": 18088,
+    "confidence": 1
+  },
+  {
+    "text": " saja",
+    "startMs": 18403,
+    "endMs": 18718,
+    "timestampMs": 18561,
+    "confidence": 1
+  },
+  {
+    "text": " eksplorasi",
+    "startMs": 18718,
+    "endMs": 19506,
+    "timestampMs": 19112,
+    "confidence": 1
+  },
+  {
+    "text": " dokumentasi",
+    "startMs": 19506,
+    "endMs": 20373,
+    "timestampMs": 19940,
+    "confidence": 1
+  },
+  {
+    "text": " resminya",
+    "startMs": 20373,
+    "endMs": 21003,
+    "timestampMs": 20688,
+    "confidence": 1
+  },
+  {
+    "text": " di",
+    "startMs": 21003,
+    "endMs": 21161,
+    "timestampMs": 21082,
+    "confidence": 1
+  },
+  {
+    "text": " remotion",
+    "startMs": 21161,
+    "endMs": 21791,
+    "timestampMs": 21476,
+    "confidence": 1
+  },
+  {
+    "text": " dot",
+    "startMs": 21791,
+    "endMs": 22027,
+    "timestampMs": 21909,
+    "confidence": 1
+  },
+  {
+    "text": " dev.",
+    "startMs": 22027,
+    "endMs": 22405,
+    "timestampMs": 22216,
+    "confidence": 1
+  },
+  {
+    "text": " Terakhir,",
+    "startMs": 22405,
+    "endMs": 23177,
+    "timestampMs": 22791,
+    "confidence": 1
+  },
+  {
+    "text": " izinkan",
+    "startMs": 23177,
+    "endMs": 23729,
+    "timestampMs": 23453,
+    "confidence": 1
+  },
+  {
+    "text": " saya",
+    "startMs": 23729,
+    "endMs": 24044,
+    "timestampMs": 23887,
+    "confidence": 1
+  },
+  {
+    "text": " menutup",
+    "startMs": 24044,
+    "endMs": 24596,
+    "timestampMs": 24320,
+    "confidence": 1
+  },
+  {
+    "text": " sesi",
+    "startMs": 24596,
+    "endMs": 24911,
+    "timestampMs": 24754,
+    "confidence": 1
+  },
+  {
+    "text": " presentasi",
+    "startMs": 24911,
+    "endMs": 25699,
+    "timestampMs": 25305,
+    "confidence": 1
+  },
+  {
+    "text": " ini",
+    "startMs": 25699,
+    "endMs": 25935,
+    "timestampMs": 25817,
+    "confidence": 1
+  },
+  {
+    "text": " dengan",
+    "startMs": 25935,
+    "endMs": 26408,
+    "timestampMs": 26172,
+    "confidence": 1
+  },
+  {
+    "text": " ucapan",
+    "startMs": 26408,
+    "endMs": 26881,
+    "timestampMs": 26645,
+    "confidence": 1
+  },
+  {
+    "text": " terima",
+    "startMs": 26881,
+    "endMs": 27354,
+    "timestampMs": 27118,
+    "confidence": 1
+  },
+  {
+    "text": " kasih.",
+    "startMs": 27354,
+    "endMs": 27890,
+    "timestampMs": 27622,
+    "confidence": 1
+  }
+]

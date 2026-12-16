@@ -10,6 +10,8 @@ import {
 } from '../animations/transitions';
 import { SLIDES_META } from '../config/presentation';
 import { VOICEOVER_CONFIG } from '../config/voiceover';
+import { SLIDE_CAPTIONS } from '../data/captionsData';
+import { KaraokeCaptions } from '../components/KaraokeCaptions';
 import { RemotionMotionProvider } from '../context/MotionContext';
 import { SLIDE_COMPONENTS } from '../slides';
 
@@ -55,10 +57,13 @@ export const RemotionPresentation: React.FC<RemotionPresentationProps> = ({
               <RemotionMotionProvider>
                 <SlideComponent slideIndex={index} totalSlides={totalSlides} />
                 {VOICEOVER_CONFIG.enabled && voiceOverPath ? (
-                  <Audio
-                    src={staticFile(voiceOverPath)}
-                    volume={VOICEOVER_CONFIG.volume}
-                  />
+                  <>
+                    <Audio
+                      src={staticFile(voiceOverPath)}
+                      volume={VOICEOVER_CONFIG.volume}
+                    />
+                    <KaraokeCaptions captions={SLIDE_CAPTIONS[meta.id] ?? []} />
+                  </>
                 ) : null}
               </RemotionMotionProvider>
             </TransitionSeries.Sequence>

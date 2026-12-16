@@ -1,0 +1,499 @@
+[
+  {
+    "text": "Memperkenalkan",
+    "startMs": 0,
+    "endMs": 1036,
+    "timestampMs": 518,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion:",
+    "startMs": 1036,
+    "endMs": 1761,
+    "timestampMs": 1399,
+    "confidence": 1
+  },
+  {
+    "text": " Video",
+    "startMs": 1761,
+    "endMs": 2131,
+    "timestampMs": 1946,
+    "confidence": 1
+  },
+  {
+    "text": " Creation",
+    "startMs": 2131,
+    "endMs": 2723,
+    "timestampMs": 2427,
+    "confidence": 1
+  },
+  {
+    "text": " Meets",
+    "startMs": 2723,
+    "endMs": 3093,
+    "timestampMs": 2908,
+    "confidence": 1
+  },
+  {
+    "text": " React.",
+    "startMs": 3093,
+    "endMs": 3596,
+    "timestampMs": 3345,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 3596,
+    "endMs": 4188,
+    "timestampMs": 3892,
+    "confidence": 1
+  },
+  {
+    "text": " adalah",
+    "startMs": 4188,
+    "endMs": 4632,
+    "timestampMs": 4410,
+    "confidence": 1
+  },
+  {
+    "text": " sebuah",
+    "startMs": 4632,
+    "endMs": 5076,
+    "timestampMs": 4854,
+    "confidence": 1
+  },
+  {
+    "text": " Framework",
+    "startMs": 5076,
+    "endMs": 5742,
+    "timestampMs": 5409,
+    "confidence": 1
+  },
+  {
+    "text": " berbasis",
+    "startMs": 5742,
+    "endMs": 6334,
+    "timestampMs": 6038,
+    "confidence": 1
+  },
+  {
+    "text": " React",
+    "startMs": 6334,
+    "endMs": 6704,
+    "timestampMs": 6519,
+    "confidence": 1
+  },
+  {
+    "text": " yang",
+    "startMs": 6704,
+    "endMs": 7000,
+    "timestampMs": 6852,
+    "confidence": 1
+  },
+  {
+    "text": " memungkinkan",
+    "startMs": 7000,
+    "endMs": 7888,
+    "timestampMs": 7444,
+    "confidence": 1
+  },
+  {
+    "text": " developer",
+    "startMs": 7888,
+    "endMs": 8554,
+    "timestampMs": 8221,
+    "confidence": 1
+  },
+  {
+    "text": " membangun",
+    "startMs": 8554,
+    "endMs": 9220,
+    "timestampMs": 8887,
+    "confidence": 1
+  },
+  {
+    "text": " video",
+    "startMs": 9220,
+    "endMs": 9590,
+    "timestampMs": 9405,
+    "confidence": 1
+  },
+  {
+    "text": " menggunakan",
+    "startMs": 9590,
+    "endMs": 10404,
+    "timestampMs": 9997,
+    "confidence": 1
+  },
+  {
+    "text": " kode.",
+    "startMs": 10404,
+    "endMs": 10833,
+    "timestampMs": 10619,
+    "confidence": 1
+  },
+  {
+    "text": " Artinya,",
+    "startMs": 10833,
+    "endMs": 11486,
+    "timestampMs": 11160,
+    "confidence": 1
+  },
+  {
+    "text": " kita",
+    "startMs": 11780,
+    "endMs": 12087,
+    "timestampMs": 11934,
+    "confidence": 1
+  },
+  {
+    "text": " bisa",
+    "startMs": 12087,
+    "endMs": 12394,
+    "timestampMs": 12241,
+    "confidence": 1
+  },
+  {
+    "text": " memakai",
+    "startMs": 12394,
+    "endMs": 12932,
+    "timestampMs": 12663,
+    "confidence": 1
+  },
+  {
+    "text": " React",
+    "startMs": 12932,
+    "endMs": 13316,
+    "timestampMs": 13124,
+    "confidence": 1
+  },
+  {
+    "text": " Components,",
+    "startMs": 13316,
+    "endMs": 14222,
+    "timestampMs": 13769,
+    "confidence": 1
+  },
+  {
+    "text": " TypeScript,",
+    "startMs": 14222,
+    "endMs": 15128,
+    "timestampMs": 14675,
+    "confidence": 1
+  },
+  {
+    "text": " CSS,",
+    "startMs": 15128,
+    "endMs": 15497,
+    "timestampMs": 15313,
+    "confidence": 1
+  },
+  {
+    "text": " dan",
+    "startMs": 15497,
+    "endMs": 15727,
+    "timestampMs": 15612,
+    "confidence": 1
+  },
+  {
+    "text": " logika",
+    "startMs": 15727,
+    "endMs": 16188,
+    "timestampMs": 15958,
+    "confidence": 1
+  },
+  {
+    "text": " pemrograman",
+    "startMs": 16188,
+    "endMs": 17033,
+    "timestampMs": 16611,
+    "confidence": 1
+  },
+  {
+    "text": " yang",
+    "startMs": 17033,
+    "endMs": 17340,
+    "timestampMs": 17187,
+    "confidence": 1
+  },
+  {
+    "text": " sudah",
+    "startMs": 17340,
+    "endMs": 17724,
+    "timestampMs": 17532,
+    "confidence": 1
+  },
+  {
+    "text": " kita",
+    "startMs": 17724,
+    "endMs": 18031,
+    "timestampMs": 17878,
+    "confidence": 1
+  },
+  {
+    "text": " kuasai.",
+    "startMs": 18031,
+    "endMs": 18630,
+    "timestampMs": 18331,
+    "confidence": 1
+  },
+  {
+    "text": " Perhatikan",
+    "startMs": 18630,
+    "endMs": 19398,
+    "timestampMs": 19014,
+    "confidence": 1
+  },
+  {
+    "text": " alurnya:",
+    "startMs": 19398,
+    "endMs": 20074,
+    "timestampMs": 19736,
+    "confidence": 1
+  },
+  {
+    "text": " kita",
+    "startMs": 20074,
+    "endMs": 20381,
+    "timestampMs": 20228,
+    "confidence": 1
+  },
+  {
+    "text": " menulis",
+    "startMs": 20381,
+    "endMs": 20919,
+    "timestampMs": 20650,
+    "confidence": 1
+  },
+  {
+    "text": " React",
+    "startMs": 20919,
+    "endMs": 21303,
+    "timestampMs": 21111,
+    "confidence": 1
+  },
+  {
+    "text": " dan",
+    "startMs": 21303,
+    "endMs": 21533,
+    "timestampMs": 21418,
+    "confidence": 1
+  },
+  {
+    "text": " TypeScript,",
+    "startMs": 21533,
+    "endMs": 22439,
+    "timestampMs": 21986,
+    "confidence": 1
+  },
+  {
+    "text": " menyusunnya",
+    "startMs": 22439,
+    "endMs": 23284,
+    "timestampMs": 22862,
+    "confidence": 1
+  },
+  {
+    "text": " dalam",
+    "startMs": 23284,
+    "endMs": 23668,
+    "timestampMs": 23476,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 23668,
+    "endMs": 24282,
+    "timestampMs": 23975,
+    "confidence": 1
+  },
+  {
+    "text": " Components,",
+    "startMs": 24282,
+    "endMs": 25188,
+    "timestampMs": 24735,
+    "confidence": 1
+  },
+  {
+    "text": " menggerakkannya",
+    "startMs": 25188,
+    "endMs": 26340,
+    "timestampMs": 25764,
+    "confidence": 1
+  },
+  {
+    "text": " lewat",
+    "startMs": 26340,
+    "endMs": 26724,
+    "timestampMs": 26532,
+    "confidence": 1
+  },
+  {
+    "text": " Animation",
+    "startMs": 26724,
+    "endMs": 27415,
+    "timestampMs": 27070,
+    "confidence": 1
+  },
+  {
+    "text": " dan",
+    "startMs": 27415,
+    "endMs": 27645,
+    "timestampMs": 27530,
+    "confidence": 1
+  },
+  {
+    "text": " Timeline,",
+    "startMs": 27645,
+    "endMs": 28397,
+    "timestampMs": 28021,
+    "confidence": 1
+  },
+  {
+    "text": " lalu",
+    "startMs": 28659,
+    "endMs": 28966,
+    "timestampMs": 28813,
+    "confidence": 1
+  },
+  {
+    "text": " Rendering",
+    "startMs": 28966,
+    "endMs": 29657,
+    "timestampMs": 29312,
+    "confidence": 1
+  },
+  {
+    "text": " Engine",
+    "startMs": 29657,
+    "endMs": 30117,
+    "timestampMs": 29887,
+    "confidence": 1
+  },
+  {
+    "text": " mengubahnya",
+    "startMs": 30117,
+    "endMs": 30961,
+    "timestampMs": 30539,
+    "confidence": 1
+  },
+  {
+    "text": " menjadi",
+    "startMs": 30961,
+    "endMs": 31498,
+    "timestampMs": 31230,
+    "confidence": 1
+  },
+  {
+    "text": " Final",
+    "startMs": 31498,
+    "endMs": 31882,
+    "timestampMs": 31690,
+    "confidence": 1
+  },
+  {
+    "text": " Video",
+    "startMs": 31882,
+    "endMs": 32266,
+    "timestampMs": 32074,
+    "confidence": 1
+  },
+  {
+    "text": " MP4.",
+    "startMs": 32266,
+    "endMs": 32634,
+    "timestampMs": 32450,
+    "confidence": 1
+  },
+  {
+    "text": " Secara",
+    "startMs": 32634,
+    "endMs": 33094,
+    "timestampMs": 32864,
+    "confidence": 1
+  },
+  {
+    "text": " teknis,",
+    "startMs": 33094,
+    "endMs": 33693,
+    "timestampMs": 33394,
+    "confidence": 1
+  },
+  {
+    "text": " bagaimana",
+    "startMs": 33693,
+    "endMs": 34384,
+    "timestampMs": 34039,
+    "confidence": 1
+  },
+  {
+    "text": " cara",
+    "startMs": 34384,
+    "endMs": 34691,
+    "timestampMs": 34538,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 34691,
+    "endMs": 35305,
+    "timestampMs": 34998,
+    "confidence": 1
+  },
+  {
+    "text": " mengubah",
+    "startMs": 35305,
+    "endMs": 35919,
+    "timestampMs": 35612,
+    "confidence": 1
+  },
+  {
+    "text": " komponen",
+    "startMs": 35919,
+    "endMs": 36533,
+    "timestampMs": 36226,
+    "confidence": 1
+  },
+  {
+    "text": " React",
+    "startMs": 36533,
+    "endMs": 36917,
+    "timestampMs": 36725,
+    "confidence": 1
+  },
+  {
+    "text": " menjadi",
+    "startMs": 36917,
+    "endMs": 37454,
+    "timestampMs": 37186,
+    "confidence": 1
+  },
+  {
+    "text": " frame-frame",
+    "startMs": 37454,
+    "endMs": 38298,
+    "timestampMs": 37876,
+    "confidence": 1
+  },
+  {
+    "text": " video",
+    "startMs": 38298,
+    "endMs": 38682,
+    "timestampMs": 38490,
+    "confidence": 1
+  },
+  {
+    "text": " yang",
+    "startMs": 38682,
+    "endMs": 38989,
+    "timestampMs": 38836,
+    "confidence": 1
+  },
+  {
+    "text": " bergerak?",
+    "startMs": 38989,
+    "endMs": 39739,
+    "timestampMs": 39364,
+    "confidence": 1
+  }
+]
