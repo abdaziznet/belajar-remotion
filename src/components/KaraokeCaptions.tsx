@@ -12,11 +12,36 @@ export const KaraokeCaptions: React.FC<KaraokeCaptionsProps> = ({ captions }) =>
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const timeMs = (frame / fps) * 1000;
-  const activeIndex = captions.findIndex(
-    (caption) => timeMs >= caption.startMs && timeMs < caption.endMs,
-  );
+  let low = 0;
+  let high = captions.length;
+  while (low < high) {
+    const middle = Math.floor((low + high) / 2);
+    if (captions[middle].startMs <= timeMs) low = middle + 1;
+    else high = middle;
+  }
+  let activeIndex = low - 1;
 
-  if (activeIndex < 0) return null;
+  if (
+    activeIndex < 0 ||
+    timeMs >= captions[captions.length - 1].endMs
+  ) {
+    return null;
+  }
+
+  // When a spoken phrase ends, return the highlight to its first visible word
+  // during the pause instead of leaving it parked on the final word.
+  const mostRecentCaption = captions[activeIndex];
+  if (
+    timeMs >= mostRecentCaption.endMs &&
+    /[.!?,;:]$/.test(mostRecentCaption.text.trim())
+  ) {
+    while (
+      activeIndex > 0 &&
+      !/[.!?,;:]$/.test(captions[activeIndex - 1].text.trim())
+    ) {
+      activeIndex -= 1;
+    }
+  }
 
   // Keep the displayed phrase short; punctuation naturally closes a phrase.
   let first = activeIndex;

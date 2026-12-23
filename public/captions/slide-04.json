@@ -1,499 +1,499 @@
 [
   {
     "text": "Memperkenalkan",
-    "startMs": 0,
-    "endMs": 1036,
-    "timestampMs": 518,
+    "startMs": 100,
+    "endMs": 788,
+    "timestampMs": 444,
     "confidence": 1
   },
   {
-    "text": " Remotion:",
-    "startMs": 1036,
-    "endMs": 1761,
-    "timestampMs": 1399,
+    "text": " Remotion",
+    "startMs": 788,
+    "endMs": 1462,
+    "timestampMs": 1125,
     "confidence": 1
   },
   {
     "text": " Video",
-    "startMs": 1761,
-    "endMs": 2131,
-    "timestampMs": 1946,
+    "startMs": 1725,
+    "endMs": 2125,
+    "timestampMs": 1925,
     "confidence": 1
   },
   {
     "text": " Creation",
-    "startMs": 2131,
-    "endMs": 2723,
-    "timestampMs": 2427,
+    "startMs": 2125,
+    "endMs": 2562,
+    "timestampMs": 2344,
     "confidence": 1
   },
   {
     "text": " Meets",
-    "startMs": 2723,
-    "endMs": 3093,
-    "timestampMs": 2908,
+    "startMs": 2562,
+    "endMs": 2875,
+    "timestampMs": 2719,
     "confidence": 1
   },
   {
-    "text": " React.",
-    "startMs": 3093,
-    "endMs": 3596,
-    "timestampMs": 3345,
+    "text": " React",
+    "startMs": 2875,
+    "endMs": 3338,
+    "timestampMs": 3107,
     "confidence": 1
   },
   {
     "text": " Remotion",
-    "startMs": 3596,
-    "endMs": 4188,
-    "timestampMs": 3892,
+    "startMs": 4175,
+    "endMs": 4825,
+    "timestampMs": 4500,
     "confidence": 1
   },
   {
     "text": " adalah",
-    "startMs": 4188,
-    "endMs": 4632,
-    "timestampMs": 4410,
+    "startMs": 4825,
+    "endMs": 5112,
+    "timestampMs": 4969,
     "confidence": 1
   },
   {
     "text": " sebuah",
-    "startMs": 4632,
-    "endMs": 5076,
-    "timestampMs": 4854,
+    "startMs": 5112,
+    "endMs": 5412,
+    "timestampMs": 5262,
     "confidence": 1
   },
   {
     "text": " Framework",
-    "startMs": 5076,
-    "endMs": 5742,
-    "timestampMs": 5409,
+    "startMs": 5412,
+    "endMs": 5800,
+    "timestampMs": 5606,
     "confidence": 1
   },
   {
     "text": " berbasis",
-    "startMs": 5742,
-    "endMs": 6334,
-    "timestampMs": 6038,
+    "startMs": 5800,
+    "endMs": 6238,
+    "timestampMs": 6019,
     "confidence": 1
   },
   {
     "text": " React",
-    "startMs": 6334,
-    "endMs": 6704,
-    "timestampMs": 6519,
+    "startMs": 6238,
+    "endMs": 6525,
+    "timestampMs": 6382,
     "confidence": 1
   },
   {
     "text": " yang",
-    "startMs": 6704,
-    "endMs": 7000,
-    "timestampMs": 6852,
+    "startMs": 6525,
+    "endMs": 6650,
+    "timestampMs": 6588,
     "confidence": 1
   },
   {
     "text": " memungkinkan",
-    "startMs": 7000,
-    "endMs": 7888,
-    "timestampMs": 7444,
+    "startMs": 6650,
+    "endMs": 7162,
+    "timestampMs": 6906,
     "confidence": 1
   },
   {
     "text": " developer",
-    "startMs": 7888,
-    "endMs": 8554,
-    "timestampMs": 8221,
+    "startMs": 7162,
+    "endMs": 7588,
+    "timestampMs": 7375,
     "confidence": 1
   },
   {
     "text": " membangun",
-    "startMs": 8554,
-    "endMs": 9220,
-    "timestampMs": 8887,
+    "startMs": 7588,
+    "endMs": 7962,
+    "timestampMs": 7775,
     "confidence": 1
   },
   {
     "text": " video",
-    "startMs": 9220,
-    "endMs": 9590,
-    "timestampMs": 9405,
+    "startMs": 7962,
+    "endMs": 8338,
+    "timestampMs": 8150,
     "confidence": 1
   },
   {
     "text": " menggunakan",
-    "startMs": 9590,
-    "endMs": 10404,
-    "timestampMs": 9997,
+    "startMs": 8338,
+    "endMs": 8850,
+    "timestampMs": 8594,
     "confidence": 1
   },
   {
-    "text": " kode.",
-    "startMs": 10404,
-    "endMs": 10833,
-    "timestampMs": 10619,
+    "text": " kode",
+    "startMs": 8850,
+    "endMs": 9300,
+    "timestampMs": 9075,
     "confidence": 1
   },
   {
-    "text": " Artinya,",
-    "startMs": 10833,
-    "endMs": 11486,
-    "timestampMs": 11160,
+    "text": " Artinya",
+    "startMs": 10150,
+    "endMs": 10812,
+    "timestampMs": 10481,
     "confidence": 1
   },
   {
     "text": " kita",
-    "startMs": 11780,
-    "endMs": 12087,
-    "timestampMs": 11934,
+    "startMs": 11088,
+    "endMs": 11312,
+    "timestampMs": 11200,
     "confidence": 1
   },
   {
     "text": " bisa",
-    "startMs": 12087,
-    "endMs": 12394,
-    "timestampMs": 12241,
+    "startMs": 11312,
+    "endMs": 11525,
+    "timestampMs": 11419,
     "confidence": 1
   },
   {
     "text": " memakai",
-    "startMs": 12394,
-    "endMs": 12932,
-    "timestampMs": 12663,
+    "startMs": 11525,
+    "endMs": 11875,
+    "timestampMs": 11700,
     "confidence": 1
   },
   {
     "text": " React",
-    "startMs": 12932,
-    "endMs": 13316,
-    "timestampMs": 13124,
+    "startMs": 11875,
+    "endMs": 12038,
+    "timestampMs": 11957,
     "confidence": 1
   },
   {
-    "text": " Components,",
-    "startMs": 13316,
-    "endMs": 14222,
-    "timestampMs": 13769,
+    "text": " Components",
+    "startMs": 12038,
+    "endMs": 12712,
+    "timestampMs": 12375,
     "confidence": 1
   },
   {
-    "text": " TypeScript,",
-    "startMs": 14222,
-    "endMs": 15128,
-    "timestampMs": 14675,
+    "text": " TypeScript",
+    "startMs": 12900,
+    "endMs": 13512,
+    "timestampMs": 13206,
     "confidence": 1
   },
   {
-    "text": " CSS,",
-    "startMs": 15128,
-    "endMs": 15497,
-    "timestampMs": 15313,
+    "text": " CSS",
+    "startMs": 13712,
+    "endMs": 14412,
+    "timestampMs": 14062,
     "confidence": 1
   },
   {
     "text": " dan",
-    "startMs": 15497,
-    "endMs": 15727,
-    "timestampMs": 15612,
+    "startMs": 14662,
+    "endMs": 14875,
+    "timestampMs": 14769,
     "confidence": 1
   },
   {
     "text": " logika",
-    "startMs": 15727,
-    "endMs": 16188,
-    "timestampMs": 15958,
+    "startMs": 14875,
+    "endMs": 15188,
+    "timestampMs": 15032,
     "confidence": 1
   },
   {
     "text": " pemrograman",
-    "startMs": 16188,
-    "endMs": 17033,
-    "timestampMs": 16611,
+    "startMs": 15188,
+    "endMs": 15738,
+    "timestampMs": 15463,
     "confidence": 1
   },
   {
     "text": " yang",
-    "startMs": 17033,
-    "endMs": 17340,
-    "timestampMs": 17187,
+    "startMs": 15738,
+    "endMs": 15862,
+    "timestampMs": 15800,
     "confidence": 1
   },
   {
     "text": " sudah",
-    "startMs": 17340,
-    "endMs": 17724,
-    "timestampMs": 17532,
+    "startMs": 15862,
+    "endMs": 16112,
+    "timestampMs": 15987,
     "confidence": 1
   },
   {
     "text": " kita",
-    "startMs": 17724,
-    "endMs": 18031,
-    "timestampMs": 17878,
+    "startMs": 16112,
+    "endMs": 16325,
+    "timestampMs": 16219,
     "confidence": 1
   },
   {
-    "text": " kuasai.",
-    "startMs": 18031,
-    "endMs": 18630,
-    "timestampMs": 18331,
+    "text": " kuasai",
+    "startMs": 16325,
+    "endMs": 16950,
+    "timestampMs": 16638,
     "confidence": 1
   },
   {
     "text": " Perhatikan",
-    "startMs": 18630,
-    "endMs": 19398,
-    "timestampMs": 19014,
+    "startMs": 17800,
+    "endMs": 18238,
+    "timestampMs": 18019,
     "confidence": 1
   },
   {
-    "text": " alurnya:",
-    "startMs": 19398,
-    "endMs": 20074,
-    "timestampMs": 19736,
+    "text": " alurnya",
+    "startMs": 18238,
+    "endMs": 18875,
+    "timestampMs": 18557,
     "confidence": 1
   },
   {
     "text": " kita",
-    "startMs": 20074,
-    "endMs": 20381,
-    "timestampMs": 20228,
+    "startMs": 19138,
+    "endMs": 19375,
+    "timestampMs": 19257,
     "confidence": 1
   },
   {
     "text": " menulis",
-    "startMs": 20381,
-    "endMs": 20919,
-    "timestampMs": 20650,
+    "startMs": 19375,
+    "endMs": 19725,
+    "timestampMs": 19550,
     "confidence": 1
   },
   {
     "text": " React",
-    "startMs": 20919,
-    "endMs": 21303,
-    "timestampMs": 21111,
+    "startMs": 19725,
+    "endMs": 19962,
+    "timestampMs": 19844,
     "confidence": 1
   },
   {
     "text": " dan",
-    "startMs": 21303,
-    "endMs": 21533,
-    "timestampMs": 21418,
+    "startMs": 19962,
+    "endMs": 20138,
+    "timestampMs": 20050,
     "confidence": 1
   },
   {
-    "text": " TypeScript,",
-    "startMs": 21533,
-    "endMs": 22439,
-    "timestampMs": 21986,
+    "text": " TypeScript",
+    "startMs": 20138,
+    "endMs": 20750,
+    "timestampMs": 20444,
     "confidence": 1
   },
   {
     "text": " menyusunnya",
-    "startMs": 22439,
-    "endMs": 23284,
-    "timestampMs": 22862,
+    "startMs": 20975,
+    "endMs": 21475,
+    "timestampMs": 21225,
     "confidence": 1
   },
   {
     "text": " dalam",
-    "startMs": 23284,
-    "endMs": 23668,
-    "timestampMs": 23476,
+    "startMs": 21475,
+    "endMs": 21700,
+    "timestampMs": 21588,
     "confidence": 1
   },
   {
     "text": " Remotion",
-    "startMs": 23668,
-    "endMs": 24282,
-    "timestampMs": 23975,
+    "startMs": 21700,
+    "endMs": 22112,
+    "timestampMs": 21906,
     "confidence": 1
   },
   {
-    "text": " Components,",
-    "startMs": 24282,
-    "endMs": 25188,
-    "timestampMs": 24735,
+    "text": " Components",
+    "startMs": 22112,
+    "endMs": 22788,
+    "timestampMs": 22450,
     "confidence": 1
   },
   {
     "text": " menggerakkannya",
-    "startMs": 25188,
-    "endMs": 26340,
-    "timestampMs": 25764,
+    "startMs": 22988,
+    "endMs": 23550,
+    "timestampMs": 23269,
     "confidence": 1
   },
   {
     "text": " lewat",
-    "startMs": 26340,
-    "endMs": 26724,
-    "timestampMs": 26532,
+    "startMs": 23550,
+    "endMs": 23800,
+    "timestampMs": 23675,
     "confidence": 1
   },
   {
     "text": " Animation",
-    "startMs": 26724,
-    "endMs": 27415,
-    "timestampMs": 27070,
+    "startMs": 23800,
+    "endMs": 24300,
+    "timestampMs": 24050,
     "confidence": 1
   },
   {
     "text": " dan",
-    "startMs": 27415,
-    "endMs": 27645,
-    "timestampMs": 27530,
+    "startMs": 24300,
+    "endMs": 24475,
+    "timestampMs": 24388,
     "confidence": 1
   },
   {
-    "text": " Timeline,",
-    "startMs": 27645,
-    "endMs": 28397,
-    "timestampMs": 28021,
+    "text": " Timeline",
+    "startMs": 24475,
+    "endMs": 25075,
+    "timestampMs": 24775,
     "confidence": 1
   },
   {
     "text": " lalu",
-    "startMs": 28659,
-    "endMs": 28966,
-    "timestampMs": 28813,
+    "startMs": 25350,
+    "endMs": 25600,
+    "timestampMs": 25475,
     "confidence": 1
   },
   {
     "text": " Rendering",
-    "startMs": 28966,
-    "endMs": 29657,
-    "timestampMs": 29312,
+    "startMs": 25600,
+    "endMs": 25862,
+    "timestampMs": 25731,
     "confidence": 1
   },
   {
     "text": " Engine",
-    "startMs": 29657,
-    "endMs": 30117,
-    "timestampMs": 29887,
+    "startMs": 25862,
+    "endMs": 26200,
+    "timestampMs": 26031,
     "confidence": 1
   },
   {
     "text": " mengubahnya",
-    "startMs": 30117,
-    "endMs": 30961,
-    "timestampMs": 30539,
+    "startMs": 26200,
+    "endMs": 26688,
+    "timestampMs": 26444,
     "confidence": 1
   },
   {
     "text": " menjadi",
-    "startMs": 30961,
-    "endMs": 31498,
-    "timestampMs": 31230,
+    "startMs": 26688,
+    "endMs": 27000,
+    "timestampMs": 26844,
     "confidence": 1
   },
   {
     "text": " Final",
-    "startMs": 31498,
-    "endMs": 31882,
-    "timestampMs": 31690,
+    "startMs": 27000,
+    "endMs": 27275,
+    "timestampMs": 27138,
     "confidence": 1
   },
   {
     "text": " Video",
-    "startMs": 31882,
-    "endMs": 32266,
-    "timestampMs": 32074,
+    "startMs": 27275,
+    "endMs": 27638,
+    "timestampMs": 27457,
     "confidence": 1
   },
   {
-    "text": " MP4.",
-    "startMs": 32266,
-    "endMs": 32634,
-    "timestampMs": 32450,
+    "text": " MP4",
+    "startMs": 27638,
+    "endMs": 28438,
+    "timestampMs": 28038,
     "confidence": 1
   },
   {
     "text": " Secara",
-    "startMs": 32634,
-    "endMs": 33094,
-    "timestampMs": 32864,
+    "startMs": 29275,
+    "endMs": 29625,
+    "timestampMs": 29450,
     "confidence": 1
   },
   {
-    "text": " teknis,",
-    "startMs": 33094,
-    "endMs": 33693,
-    "timestampMs": 33394,
+    "text": " teknis",
+    "startMs": 29625,
+    "endMs": 30200,
+    "timestampMs": 29913,
     "confidence": 1
   },
   {
     "text": " bagaimana",
-    "startMs": 33693,
-    "endMs": 34384,
-    "timestampMs": 34039,
+    "startMs": 30475,
+    "endMs": 30950,
+    "timestampMs": 30713,
     "confidence": 1
   },
   {
     "text": " cara",
-    "startMs": 34384,
-    "endMs": 34691,
-    "timestampMs": 34538,
+    "startMs": 30950,
+    "endMs": 31162,
+    "timestampMs": 31056,
     "confidence": 1
   },
   {
     "text": " Remotion",
-    "startMs": 34691,
-    "endMs": 35305,
-    "timestampMs": 34998,
+    "startMs": 31162,
+    "endMs": 31600,
+    "timestampMs": 31381,
     "confidence": 1
   },
   {
     "text": " mengubah",
-    "startMs": 35305,
-    "endMs": 35919,
-    "timestampMs": 35612,
+    "startMs": 31600,
+    "endMs": 31925,
+    "timestampMs": 31763,
     "confidence": 1
   },
   {
     "text": " komponen",
-    "startMs": 35919,
-    "endMs": 36533,
-    "timestampMs": 36226,
+    "startMs": 31925,
+    "endMs": 32325,
+    "timestampMs": 32125,
     "confidence": 1
   },
   {
     "text": " React",
-    "startMs": 36533,
-    "endMs": 36917,
-    "timestampMs": 36725,
+    "startMs": 32325,
+    "endMs": 32588,
+    "timestampMs": 32457,
     "confidence": 1
   },
   {
     "text": " menjadi",
-    "startMs": 36917,
-    "endMs": 37454,
-    "timestampMs": 37186,
+    "startMs": 32588,
+    "endMs": 32900,
+    "timestampMs": 32744,
     "confidence": 1
   },
   {
     "text": " frame-frame",
-    "startMs": 37454,
-    "endMs": 38298,
-    "timestampMs": 37876,
+    "startMs": 32900,
+    "endMs": 33425,
+    "timestampMs": 33163,
     "confidence": 1
   },
   {
     "text": " video",
-    "startMs": 38298,
-    "endMs": 38682,
-    "timestampMs": 38490,
+    "startMs": 33425,
+    "endMs": 33750,
+    "timestampMs": 33588,
     "confidence": 1
   },
   {
     "text": " yang",
-    "startMs": 38682,
-    "endMs": 38989,
-    "timestampMs": 38836,
+    "startMs": 33750,
+    "endMs": 33875,
+    "timestampMs": 33813,
     "confidence": 1
   },
   {
-    "text": " bergerak?",
-    "startMs": 38989,
-    "endMs": 39739,
-    "timestampMs": 39364,
+    "text": " bergerak",
+    "startMs": 33875,
+    "endMs": 34450,
+    "timestampMs": 34163,
     "confidence": 1
   }
 ]

@@ -1,0 +1,357 @@
+[
+  {
+    "text": "Memperkenalkan",
+    "startMs": 100,
+    "endMs": 788
+  },
+  {
+    "text": "Remotion",
+    "startMs": 788,
+    "endMs": 1462
+  },
+  {
+    "text": "Video",
+    "startMs": 1725,
+    "endMs": 2125
+  },
+  {
+    "text": "Creation",
+    "startMs": 2125,
+    "endMs": 2562
+  },
+  {
+    "text": "Meets",
+    "startMs": 2562,
+    "endMs": 2875
+  },
+  {
+    "text": "React",
+    "startMs": 2875,
+    "endMs": 3338
+  },
+  {
+    "text": "Remotion",
+    "startMs": 4175,
+    "endMs": 4825
+  },
+  {
+    "text": "adalah",
+    "startMs": 4825,
+    "endMs": 5112
+  },
+  {
+    "text": "sebuah",
+    "startMs": 5112,
+    "endMs": 5412
+  },
+  {
+    "text": "Framework",
+    "startMs": 5412,
+    "endMs": 5800
+  },
+  {
+    "text": "berbasis",
+    "startMs": 5800,
+    "endMs": 6238
+  },
+  {
+    "text": "React",
+    "startMs": 6238,
+    "endMs": 6525
+  },
+  {
+    "text": "yang",
+    "startMs": 6525,
+    "endMs": 6650
+  },
+  {
+    "text": "memungkinkan",
+    "startMs": 6650,
+    "endMs": 7162
+  },
+  {
+    "text": "developer",
+    "startMs": 7162,
+    "endMs": 7588
+  },
+  {
+    "text": "membangun",
+    "startMs": 7588,
+    "endMs": 7962
+  },
+  {
+    "text": "video",
+    "startMs": 7962,
+    "endMs": 8338
+  },
+  {
+    "text": "menggunakan",
+    "startMs": 8338,
+    "endMs": 8850
+  },
+  {
+    "text": "kode",
+    "startMs": 8850,
+    "endMs": 9300
+  },
+  {
+    "text": "Artinya",
+    "startMs": 10150,
+    "endMs": 10812
+  },
+  {
+    "text": "kita",
+    "startMs": 11088,
+    "endMs": 11312
+  },
+  {
+    "text": "bisa",
+    "startMs": 11312,
+    "endMs": 11525
+  },
+  {
+    "text": "memakai",
+    "startMs": 11525,
+    "endMs": 11875
+  },
+  {
+    "text": "React",
+    "startMs": 11875,
+    "endMs": 12038
+  },
+  {
+    "text": "Components",
+    "startMs": 12038,
+    "endMs": 12712
+  },
+  {
+    "text": "TypeScript",
+    "startMs": 12900,
+    "endMs": 13512
+  },
+  {
+    "text": "CSS",
+    "startMs": 13712,
+    "endMs": 14412
+  },
+  {
+    "text": "dan",
+    "startMs": 14662,
+    "endMs": 14875
+  },
+  {
+    "text": "logika",
+    "startMs": 14875,
+    "endMs": 15188
+  },
+  {
+    "text": "pemrograman",
+    "startMs": 15188,
+    "endMs": 15738
+  },
+  {
+    "text": "yang",
+    "startMs": 15738,
+    "endMs": 15862
+  },
+  {
+    "text": "sudah",
+    "startMs": 15862,
+    "endMs": 16112
+  },
+  {
+    "text": "kita",
+    "startMs": 16112,
+    "endMs": 16325
+  },
+  {
+    "text": "kuasai",
+    "startMs": 16325,
+    "endMs": 16950
+  },
+  {
+    "text": "Perhatikan",
+    "startMs": 17800,
+    "endMs": 18238
+  },
+  {
+    "text": "alurnya",
+    "startMs": 18238,
+    "endMs": 18875
+  },
+  {
+    "text": "kita",
+    "startMs": 19138,
+    "endMs": 19375
+  },
+  {
+    "text": "menulis",
+    "startMs": 19375,
+    "endMs": 19725
+  },
+  {
+    "text": "React",
+    "startMs": 19725,
+    "endMs": 19962
+  },
+  {
+    "text": "dan",
+    "startMs": 19962,
+    "endMs": 20138
+  },
+  {
+    "text": "TypeScript",
+    "startMs": 20138,
+    "endMs": 20750
+  },
+  {
+    "text": "menyusunnya",
+    "startMs": 20975,
+    "endMs": 21475
+  },
+  {
+    "text": "dalam",
+    "startMs": 21475,
+    "endMs": 21700
+  },
+  {
+    "text": "Remotion",
+    "startMs": 21700,
+    "endMs": 22112
+  },
+  {
+    "text": "Components",
+    "startMs": 22112,
+    "endMs": 22788
+  },
+  {
+    "text": "menggerakkannya",
+    "startMs": 22988,
+    "endMs": 23550
+  },
+  {
+    "text": "lewat",
+    "startMs": 23550,
+    "endMs": 23800
+  },
+  {
+    "text": "Animation",
+    "startMs": 23800,
+    "endMs": 24300
+  },
+  {
+    "text": "dan",
+    "startMs": 24300,
+    "endMs": 24475
+  },
+  {
+    "text": "Timeline",
+    "startMs": 24475,
+    "endMs": 25075
+  },
+  {
+    "text": "lalu",
+    "startMs": 25350,
+    "endMs": 25600
+  },
+  {
+    "text": "Rendering",
+    "startMs": 25600,
+    "endMs": 25862
+  },
+  {
+    "text": "Engine",
+    "startMs": 25862,
+    "endMs": 26200
+  },
+  {
+    "text": "mengubahnya",
+    "startMs": 26200,
+    "endMs": 26688
+  },
+  {
+    "text": "menjadi",
+    "startMs": 26688,
+    "endMs": 27000
+  },
+  {
+    "text": "Final",
+    "startMs": 27000,
+    "endMs": 27275
+  },
+  {
+    "text": "Video",
+    "startMs": 27275,
+    "endMs": 27638
+  },
+  {
+    "text": "MP4",
+    "startMs": 27638,
+    "endMs": 28438
+  },
+  {
+    "text": "Secara",
+    "startMs": 29275,
+    "endMs": 29625
+  },
+  {
+    "text": "teknis",
+    "startMs": 29625,
+    "endMs": 30200
+  },
+  {
+    "text": "bagaimana",
+    "startMs": 30475,
+    "endMs": 30950
+  },
+  {
+    "text": "cara",
+    "startMs": 30950,
+    "endMs": 31162
+  },
+  {
+    "text": "Remotion",
+    "startMs": 31162,
+    "endMs": 31600
+  },
+  {
+    "text": "mengubah",
+    "startMs": 31600,
+    "endMs": 31925
+  },
+  {
+    "text": "komponen",
+    "startMs": 31925,
+    "endMs": 32325
+  },
+  {
+    "text": "React",
+    "startMs": 32325,
+    "endMs": 32588
+  },
+  {
+    "text": "menjadi",
+    "startMs": 32588,
+    "endMs": 32900
+  },
+  {
+    "text": "frame-frame",
+    "startMs": 32900,
+    "endMs": 33425
+  },
+  {
+    "text": "video",
+    "startMs": 33425,
+    "endMs": 33750
+  },
+  {
+    "text": "yang",
+    "startMs": 33750,
+    "endMs": 33875
+  },
+  {
+    "text": "bergerak",
+    "startMs": 33875,
+    "endMs": 34450
+  }
+]

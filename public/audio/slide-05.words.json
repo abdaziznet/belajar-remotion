@@ -1,0 +1,427 @@
+[
+  {
+    "text": "Prinsip",
+    "startMs": 112,
+    "endMs": 450
+  },
+  {
+    "text": "utamanya",
+    "startMs": 450,
+    "endMs": 900
+  },
+  {
+    "text": "adalah",
+    "startMs": 900,
+    "endMs": 1500
+  },
+  {
+    "text": "setiap",
+    "startMs": 1750,
+    "endMs": 2088
+  },
+  {
+    "text": "Frame",
+    "startMs": 2088,
+    "endMs": 2425
+  },
+  {
+    "text": "dapat",
+    "startMs": 2425,
+    "endMs": 2675
+  },
+  {
+    "text": "dikendalikan",
+    "startMs": 2675,
+    "endMs": 3212
+  },
+  {
+    "text": "melalui",
+    "startMs": 3212,
+    "endMs": 3550
+  },
+  {
+    "text": "kode",
+    "startMs": 3550,
+    "endMs": 4025
+  },
+  {
+    "text": "Ada",
+    "startMs": 4862,
+    "endMs": 5162
+  },
+  {
+    "text": "enam",
+    "startMs": 5162,
+    "endMs": 5412
+  },
+  {
+    "text": "konsep",
+    "startMs": 5412,
+    "endMs": 5762
+  },
+  {
+    "text": "fundamental",
+    "startMs": 5762,
+    "endMs": 6362
+  },
+  {
+    "text": "di",
+    "startMs": 6362,
+    "endMs": 6500
+  },
+  {
+    "text": "Remotion",
+    "startMs": 6500,
+    "endMs": 7200
+  },
+  {
+    "text": "Video",
+    "startMs": 8050,
+    "endMs": 8388
+  },
+  {
+    "text": "tersusun",
+    "startMs": 8388,
+    "endMs": 8838
+  },
+  {
+    "text": "dari",
+    "startMs": 8838,
+    "endMs": 9000
+  },
+  {
+    "text": "Frame",
+    "startMs": 9000,
+    "endMs": 9550
+  },
+  {
+    "text": "dibungkus",
+    "startMs": 9825,
+    "endMs": 10350
+  },
+  {
+    "text": "dalam",
+    "startMs": 10350,
+    "endMs": 10575
+  },
+  {
+    "text": "Composition",
+    "startMs": 10575,
+    "endMs": 11200
+  },
+  {
+    "text": "yang",
+    "startMs": 11200,
+    "endMs": 11325
+  },
+  {
+    "text": "mengatur",
+    "startMs": 11325,
+    "endMs": 11625
+  },
+  {
+    "text": "resolusi",
+    "startMs": 11625,
+    "endMs": 12350
+  },
+  {
+    "text": "FPS",
+    "startMs": 12588,
+    "endMs": 13312
+  },
+  {
+    "text": "dan",
+    "startMs": 13525,
+    "endMs": 13775
+  },
+  {
+    "text": "durasi",
+    "startMs": 13775,
+    "endMs": 14375
+  },
+  {
+    "text": "Kapan",
+    "startMs": 15225,
+    "endMs": 15462
+  },
+  {
+    "text": "elemen",
+    "startMs": 15462,
+    "endMs": 15750
+  },
+  {
+    "text": "muncul",
+    "startMs": 15750,
+    "endMs": 16075
+  },
+  {
+    "text": "diatur",
+    "startMs": 16075,
+    "endMs": 16425
+  },
+  {
+    "text": "oleh",
+    "startMs": 16425,
+    "endMs": 16588
+  },
+  {
+    "text": "Sequence",
+    "startMs": 16588,
+    "endMs": 17212
+  },
+  {
+    "text": "perubahan",
+    "startMs": 17450,
+    "endMs": 17850
+  },
+  {
+    "text": "nilai",
+    "startMs": 17850,
+    "endMs": 18062
+  },
+  {
+    "text": "dipetakan",
+    "startMs": 18062,
+    "endMs": 18512
+  },
+  {
+    "text": "oleh",
+    "startMs": 18512,
+    "endMs": 18688
+  },
+  {
+    "text": "Interpolation",
+    "startMs": 18688,
+    "endMs": 19500
+  },
+  {
+    "text": "dan",
+    "startMs": 19788,
+    "endMs": 20012
+  },
+  {
+    "text": "gerakan",
+    "startMs": 20012,
+    "endMs": 20275
+  },
+  {
+    "text": "natural",
+    "startMs": 20275,
+    "endMs": 20625
+  },
+  {
+    "text": "dibuat",
+    "startMs": 20625,
+    "endMs": 20975
+  },
+  {
+    "text": "lewat",
+    "startMs": 20975,
+    "endMs": 21200
+  },
+  {
+    "text": "Spring",
+    "startMs": 21200,
+    "endMs": 21475
+  },
+  {
+    "text": "Animation",
+    "startMs": 21475,
+    "endMs": 22012
+  },
+  {
+    "text": "sebelum",
+    "startMs": 22012,
+    "endMs": 22312
+  },
+  {
+    "text": "akhirnya",
+    "startMs": 22312,
+    "endMs": 22712
+  },
+  {
+    "text": "masuk",
+    "startMs": 22712,
+    "endMs": 23000
+  },
+  {
+    "text": "tahap",
+    "startMs": 23000,
+    "endMs": 23250
+  },
+  {
+    "text": "Rendering",
+    "startMs": 23250,
+    "endMs": 23812
+  },
+  {
+    "text": "Cukup",
+    "startMs": 24662,
+    "endMs": 24925
+  },
+  {
+    "text": "dengan",
+    "startMs": 24925,
+    "endMs": 25150
+  },
+  {
+    "text": "hook",
+    "startMs": 25150,
+    "endMs": 25350
+  },
+  {
+    "text": "useCurrentFrame",
+    "startMs": 25350,
+    "endMs": 26150
+  },
+  {
+    "text": "dan",
+    "startMs": 26150,
+    "endMs": 26338
+  },
+  {
+    "text": "fungsi",
+    "startMs": 26338,
+    "endMs": 26638
+  },
+  {
+    "text": "interpolate",
+    "startMs": 26638,
+    "endMs": 27425
+  },
+  {
+    "text": "setiap",
+    "startMs": 27762,
+    "endMs": 28075
+  },
+  {
+    "text": "perpindahan",
+    "startMs": 28075,
+    "endMs": 28500
+  },
+  {
+    "text": "frame",
+    "startMs": 28500,
+    "endMs": 28725
+  },
+  {
+    "text": "otomatis",
+    "startMs": 28725,
+    "endMs": 29262
+  },
+  {
+    "text": "mengubah",
+    "startMs": 29262,
+    "endMs": 29562
+  },
+  {
+    "text": "nilai",
+    "startMs": 29562,
+    "endMs": 29788
+  },
+  {
+    "text": "opacity",
+    "startMs": 29788,
+    "endMs": 30350
+  },
+  {
+    "text": "dan",
+    "startMs": 30350,
+    "endMs": 30538
+  },
+  {
+    "text": "posisi",
+    "startMs": 30538,
+    "endMs": 30888
+  },
+  {
+    "text": "objek",
+    "startMs": 30888,
+    "endMs": 31275
+  },
+  {
+    "text": "secara",
+    "startMs": 31275,
+    "endMs": 31600
+  },
+  {
+    "text": "deterministik",
+    "startMs": 31600,
+    "endMs": 32412
+  },
+  {
+    "text": "Dari",
+    "startMs": 33250,
+    "endMs": 33500
+  },
+  {
+    "text": "fondasi",
+    "startMs": 33500,
+    "endMs": 33912
+  },
+  {
+    "text": "yang",
+    "startMs": 33912,
+    "endMs": 34000
+  },
+  {
+    "text": "sederhana",
+    "startMs": 34000,
+    "endMs": 34462
+  },
+  {
+    "text": "inilah",
+    "startMs": 34462,
+    "endMs": 34750
+  },
+  {
+    "text": "lahir",
+    "startMs": 34750,
+    "endMs": 35075
+  },
+  {
+    "text": "berbagai",
+    "startMs": 35075,
+    "endMs": 35450
+  },
+  {
+    "text": "fitur",
+    "startMs": 35450,
+    "endMs": 35700
+  },
+  {
+    "text": "utama",
+    "startMs": 35700,
+    "endMs": 36088
+  },
+  {
+    "text": "yang",
+    "startMs": 36088,
+    "endMs": 36238
+  },
+  {
+    "text": "membuat",
+    "startMs": 36238,
+    "endMs": 36512
+  },
+  {
+    "text": "produksi",
+    "startMs": 36512,
+    "endMs": 36888
+  },
+  {
+    "text": "video",
+    "startMs": 36888,
+    "endMs": 37250
+  },
+  {
+    "text": "sangat",
+    "startMs": 37250,
+    "endMs": 37550
+  },
+  {
+    "text": "fleksibel",
+    "startMs": 37550,
+    "endMs": 38275
+  }
+]

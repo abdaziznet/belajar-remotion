@@ -1,0 +1,647 @@
+[
+  {
+    "text": "Remotion",
+    "startMs": 100,
+    "endMs": 600
+  },
+  {
+    "text": "dirancang",
+    "startMs": 600,
+    "endMs": 1050
+  },
+  {
+    "text": "agar",
+    "startMs": 1050,
+    "endMs": 1275
+  },
+  {
+    "text": "langsung",
+    "startMs": 1275,
+    "endMs": 1600
+  },
+  {
+    "text": "menyatu",
+    "startMs": 1600,
+    "endMs": 1950
+  },
+  {
+    "text": "dengan",
+    "startMs": 1950,
+    "endMs": 2175
+  },
+  {
+    "text": "ekosistem",
+    "startMs": 2175,
+    "endMs": 2738
+  },
+  {
+    "text": "yang",
+    "startMs": 2738,
+    "endMs": 2888
+  },
+  {
+    "text": "sudah",
+    "startMs": 2888,
+    "endMs": 3125
+  },
+  {
+    "text": "dipakai",
+    "startMs": 3125,
+    "endMs": 3500
+  },
+  {
+    "text": "developer",
+    "startMs": 3500,
+    "endMs": 3950
+  },
+  {
+    "text": "sehari-hari",
+    "startMs": 3950,
+    "endMs": 4700
+  },
+  {
+    "text": "Di",
+    "startMs": 5550,
+    "endMs": 5700
+  },
+  {
+    "text": "sisi",
+    "startMs": 5700,
+    "endMs": 5975
+  },
+  {
+    "text": "Core",
+    "startMs": 5975,
+    "endMs": 6138
+  },
+  {
+    "text": "Development",
+    "startMs": 6138,
+    "endMs": 6675
+  },
+  {
+    "text": "ada",
+    "startMs": 6675,
+    "endMs": 6900
+  },
+  {
+    "text": "React",
+    "startMs": 6900,
+    "endMs": 7312
+  },
+  {
+    "text": "TypeScript",
+    "startMs": 7538,
+    "endMs": 8138
+  },
+  {
+    "text": "HTML",
+    "startMs": 8338,
+    "endMs": 9100
+  },
+  {
+    "text": "CSS",
+    "startMs": 9350,
+    "endMs": 10075
+  },
+  {
+    "text": "SVG",
+    "startMs": 10288,
+    "endMs": 11000
+  },
+  {
+    "text": "dan",
+    "startMs": 11200,
+    "endMs": 11475
+  },
+  {
+    "text": "Canvas",
+    "startMs": 11475,
+    "endMs": 12125
+  },
+  {
+    "text": "Untuk",
+    "startMs": 12975,
+    "endMs": 13225
+  },
+  {
+    "text": "grafis",
+    "startMs": 13225,
+    "endMs": 13562
+  },
+  {
+    "text": "lanjutan",
+    "startMs": 13562,
+    "endMs": 14012
+  },
+  {
+    "text": "dan",
+    "startMs": 14012,
+    "endMs": 14162
+  },
+  {
+    "text": "3D",
+    "startMs": 14162,
+    "endMs": 14812
+  },
+  {
+    "text": "kita",
+    "startMs": 15088,
+    "endMs": 15325
+  },
+  {
+    "text": "bisa",
+    "startMs": 15325,
+    "endMs": 15538
+  },
+  {
+    "text": "menggabungkannya",
+    "startMs": 15538,
+    "endMs": 16162
+  },
+  {
+    "text": "dengan",
+    "startMs": 16162,
+    "endMs": 16362
+  },
+  {
+    "text": "library",
+    "startMs": 16362,
+    "endMs": 16675
+  },
+  {
+    "text": "pihak",
+    "startMs": 16675,
+    "endMs": 16912
+  },
+  {
+    "text": "ketiga",
+    "startMs": 16912,
+    "endMs": 17262
+  },
+  {
+    "text": "seperti",
+    "startMs": 17262,
+    "endMs": 17625
+  },
+  {
+    "text": "Three",
+    "startMs": 17625,
+    "endMs": 17850
+  },
+  {
+    "text": "js",
+    "startMs": 17850,
+    "endMs": 18462
+  },
+  {
+    "text": "React",
+    "startMs": 18700,
+    "endMs": 18938
+  },
+  {
+    "text": "Three",
+    "startMs": 18938,
+    "endMs": 19088
+  },
+  {
+    "text": "Fiber",
+    "startMs": 19088,
+    "endMs": 19600
+  },
+  {
+    "text": "atau",
+    "startMs": 19825,
+    "endMs": 20088
+  },
+  {
+    "text": "Lottie",
+    "startMs": 20088,
+    "endMs": 20650
+  },
+  {
+    "text": "bahkan",
+    "startMs": 20900,
+    "endMs": 21238
+  },
+  {
+    "text": "ikon",
+    "startMs": 21238,
+    "endMs": 21488
+  },
+  {
+    "text": "3D",
+    "startMs": 21488,
+    "endMs": 21912
+  },
+  {
+    "text": "di",
+    "startMs": 21912,
+    "endMs": 22000
+  },
+  {
+    "text": "slide",
+    "startMs": 22000,
+    "endMs": 22312
+  },
+  {
+    "text": "pembuka",
+    "startMs": 22312,
+    "endMs": 22650
+  },
+  {
+    "text": "tadi",
+    "startMs": 22650,
+    "endMs": 22888
+  },
+  {
+    "text": "dibangun",
+    "startMs": 22888,
+    "endMs": 23300
+  },
+  {
+    "text": "dengan",
+    "startMs": 23300,
+    "endMs": 23525
+  },
+  {
+    "text": "integrasi",
+    "startMs": 23525,
+    "endMs": 23975
+  },
+  {
+    "text": "ini",
+    "startMs": 23975,
+    "endMs": 24375
+  },
+  {
+    "text": "Untuk",
+    "startMs": 25225,
+    "endMs": 25475
+  },
+  {
+    "text": "pengolahan",
+    "startMs": 25475,
+    "endMs": 25875
+  },
+  {
+    "text": "media",
+    "startMs": 25875,
+    "endMs": 26450
+  },
+  {
+    "text": "Remotion",
+    "startMs": 26750,
+    "endMs": 27225
+  },
+  {
+    "text": "bekerja",
+    "startMs": 27225,
+    "endMs": 27600
+  },
+  {
+    "text": "berdampingan",
+    "startMs": 27600,
+    "endMs": 28238
+  },
+  {
+    "text": "dengan",
+    "startMs": 28238,
+    "endMs": 28538
+  },
+  {
+    "text": "FFmpeg",
+    "startMs": 28538,
+    "endMs": 29225
+  },
+  {
+    "text": "Sedangkan",
+    "startMs": 30075,
+    "endMs": 30525
+  },
+  {
+    "text": "untuk",
+    "startMs": 30525,
+    "endMs": 30762
+  },
+  {
+    "text": "AI",
+    "startMs": 30762,
+    "endMs": 30975
+  },
+  {
+    "text": "dan",
+    "startMs": 30975,
+    "endMs": 31138
+  },
+  {
+    "text": "Automation",
+    "startMs": 31138,
+    "endMs": 31900
+  },
+  {
+    "text": "seperti",
+    "startMs": 32138,
+    "endMs": 32550
+  },
+  {
+    "text": "OpenAI",
+    "startMs": 32550,
+    "endMs": 32912
+  },
+  {
+    "text": "API",
+    "startMs": 32912,
+    "endMs": 33438
+  },
+  {
+    "text": "Claude",
+    "startMs": 33662,
+    "endMs": 33888
+  },
+  {
+    "text": "API",
+    "startMs": 33888,
+    "endMs": 34400
+  },
+  {
+    "text": "atau",
+    "startMs": 34638,
+    "endMs": 34912
+  },
+  {
+    "text": "Gemini",
+    "startMs": 34912,
+    "endMs": 35188
+  },
+  {
+    "text": "API",
+    "startMs": 35188,
+    "endMs": 35662
+  },
+  {
+    "text": "perlu",
+    "startMs": 35950,
+    "endMs": 36188
+  },
+  {
+    "text": "dicatat",
+    "startMs": 36188,
+    "endMs": 36588
+  },
+  {
+    "text": "bahwa",
+    "startMs": 36588,
+    "endMs": 36862
+  },
+  {
+    "text": "AI",
+    "startMs": 36862,
+    "endMs": 36988
+  },
+  {
+    "text": "ini",
+    "startMs": 36988,
+    "endMs": 37200
+  },
+  {
+    "text": "terhubung",
+    "startMs": 37200,
+    "endMs": 37625
+  },
+  {
+    "text": "melalui",
+    "startMs": 37625,
+    "endMs": 37912
+  },
+  {
+    "text": "API",
+    "startMs": 37912,
+    "endMs": 38100
+  },
+  {
+    "text": "eksternal",
+    "startMs": 38100,
+    "endMs": 38600
+  },
+  {
+    "text": "untuk",
+    "startMs": 38600,
+    "endMs": 38800
+  },
+  {
+    "text": "menghasilkan",
+    "startMs": 38800,
+    "endMs": 39338
+  },
+  {
+    "text": "teks",
+    "startMs": 39338,
+    "endMs": 39762
+  },
+  {
+    "text": "gambar",
+    "startMs": 39988,
+    "endMs": 40600
+  },
+  {
+    "text": "atau",
+    "startMs": 40825,
+    "endMs": 41050
+  },
+  {
+    "text": "suara",
+    "startMs": 41050,
+    "endMs": 41638
+  },
+  {
+    "text": "bukan",
+    "startMs": 41850,
+    "endMs": 42138
+  },
+  {
+    "text": "fitur",
+    "startMs": 42138,
+    "endMs": 42412
+  },
+  {
+    "text": "bawaan",
+    "startMs": 42412,
+    "endMs": 42750
+  },
+  {
+    "text": "native",
+    "startMs": 42750,
+    "endMs": 43138
+  },
+  {
+    "text": "Remotion",
+    "startMs": 43138,
+    "endMs": 43788
+  },
+  {
+    "text": "Terakhir",
+    "startMs": 44625,
+    "endMs": 45225
+  },
+  {
+    "text": "proses",
+    "startMs": 45512,
+    "endMs": 45850
+  },
+  {
+    "text": "Rendering",
+    "startMs": 45850,
+    "endMs": 46175
+  },
+  {
+    "text": "dapat",
+    "startMs": 46175,
+    "endMs": 46400
+  },
+  {
+    "text": "dijalankan",
+    "startMs": 46400,
+    "endMs": 46900
+  },
+  {
+    "text": "lokal",
+    "startMs": 46900,
+    "endMs": 47162
+  },
+  {
+    "text": "via",
+    "startMs": 47162,
+    "endMs": 47362
+  },
+  {
+    "text": "Remotion",
+    "startMs": 47362,
+    "endMs": 47762
+  },
+  {
+    "text": "CLI",
+    "startMs": 47762,
+    "endMs": 48200
+  },
+  {
+    "text": "maupun",
+    "startMs": 48200,
+    "endMs": 48575
+  },
+  {
+    "text": "di",
+    "startMs": 48575,
+    "endMs": 48662
+  },
+  {
+    "text": "cloud",
+    "startMs": 48662,
+    "endMs": 49000
+  },
+  {
+    "text": "lewat",
+    "startMs": 49000,
+    "endMs": 49275
+  },
+  {
+    "text": "Remotion",
+    "startMs": 49275,
+    "endMs": 49725
+  },
+  {
+    "text": "Lambda",
+    "startMs": 49725,
+    "endMs": 50300
+  },
+  {
+    "text": "Sekarang",
+    "startMs": 51138,
+    "endMs": 51488
+  },
+  {
+    "text": "mari",
+    "startMs": 51488,
+    "endMs": 51725
+  },
+  {
+    "text": "kita",
+    "startMs": 51725,
+    "endMs": 51912
+  },
+  {
+    "text": "lihat",
+    "startMs": 51912,
+    "endMs": 52138
+  },
+  {
+    "text": "seperti",
+    "startMs": 52138,
+    "endMs": 52438
+  },
+  {
+    "text": "apa",
+    "startMs": 52438,
+    "endMs": 52612
+  },
+  {
+    "text": "alur",
+    "startMs": 52612,
+    "endMs": 52800
+  },
+  {
+    "text": "kerja",
+    "startMs": 52800,
+    "endMs": 53150
+  },
+  {
+    "text": "nyata",
+    "startMs": 53150,
+    "endMs": 53425
+  },
+  {
+    "text": "seorang",
+    "startMs": 53425,
+    "endMs": 53712
+  },
+  {
+    "text": "developer",
+    "startMs": 53712,
+    "endMs": 54188
+  },
+  {
+    "text": "dari",
+    "startMs": 54188,
+    "endMs": 54375
+  },
+  {
+    "text": "menulis",
+    "startMs": 54375,
+    "endMs": 54675
+  },
+  {
+    "text": "kode",
+    "startMs": 54675,
+    "endMs": 55062
+  },
+  {
+    "text": "sampai",
+    "startMs": 55062,
+    "endMs": 55400
+  },
+  {
+    "text": "menjadi",
+    "startMs": 55400,
+    "endMs": 55762
+  },
+  {
+    "text": "file",
+    "startMs": 55762,
+    "endMs": 56012
+  },
+  {
+    "text": "video",
+    "startMs": 56012,
+    "endMs": 56562
+  }
+]

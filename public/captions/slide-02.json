@@ -1,576 +1,576 @@
 [
   {
     "text": "Semua",
-    "startMs": 0,
-    "endMs": 384,
-    "timestampMs": 192,
+    "startMs": 112,
+    "endMs": 438,
+    "timestampMs": 275,
     "confidence": 1
   },
   {
     "text": " berawal",
-    "startMs": 384,
-    "endMs": 922,
-    "timestampMs": 653,
+    "startMs": 438,
+    "endMs": 812,
+    "timestampMs": 625,
     "confidence": 1
   },
   {
     "text": " dari",
-    "startMs": 922,
-    "endMs": 1230,
-    "timestampMs": 1076,
+    "startMs": 812,
+    "endMs": 975,
+    "timestampMs": 894,
     "confidence": 1
   },
   {
     "text": " satu",
-    "startMs": 1230,
-    "endMs": 1538,
-    "timestampMs": 1384,
+    "startMs": 975,
+    "endMs": 1200,
+    "timestampMs": 1088,
     "confidence": 1
   },
   {
     "text": " pertanyaan",
-    "startMs": 1538,
-    "endMs": 2307,
-    "timestampMs": 1923,
+    "startMs": 1200,
+    "endMs": 1638,
+    "timestampMs": 1419,
     "confidence": 1
   },
   {
-    "text": " sederhana:",
-    "startMs": 2307,
-    "endMs": 3137,
-    "timestampMs": 2722,
+    "text": " sederhana",
+    "startMs": 1638,
+    "endMs": 2325,
+    "timestampMs": 1982,
     "confidence": 1
   },
   {
     "text": " bagaimana",
-    "startMs": 3137,
-    "endMs": 3829,
-    "timestampMs": 3483,
+    "startMs": 2612,
+    "endMs": 3150,
+    "timestampMs": 2881,
     "confidence": 1
   },
   {
     "text": " jika",
-    "startMs": 3829,
-    "endMs": 4137,
-    "timestampMs": 3983,
+    "startMs": 3150,
+    "endMs": 3362,
+    "timestampMs": 3256,
     "confidence": 1
   },
   {
     "text": " video",
-    "startMs": 4137,
-    "endMs": 4521,
-    "timestampMs": 4329,
+    "startMs": 3362,
+    "endMs": 3675,
+    "timestampMs": 3519,
     "confidence": 1
   },
   {
     "text": " bisa",
-    "startMs": 4521,
-    "endMs": 4829,
-    "timestampMs": 4675,
+    "startMs": 3675,
+    "endMs": 3888,
+    "timestampMs": 3782,
     "confidence": 1
   },
   {
     "text": " dibuat",
-    "startMs": 4829,
-    "endMs": 5290,
-    "timestampMs": 5060,
+    "startMs": 3888,
+    "endMs": 4225,
+    "timestampMs": 4057,
     "confidence": 1
   },
   {
     "text": " seperti",
-    "startMs": 5290,
-    "endMs": 5828,
-    "timestampMs": 5559,
+    "startMs": 4225,
+    "endMs": 4525,
+    "timestampMs": 4375,
     "confidence": 1
   },
   {
     "text": " kita",
-    "startMs": 5828,
-    "endMs": 6136,
-    "timestampMs": 5982,
+    "startMs": 4525,
+    "endMs": 4738,
+    "timestampMs": 4632,
     "confidence": 1
   },
   {
     "text": " menulis",
-    "startMs": 6136,
-    "endMs": 6674,
-    "timestampMs": 6405,
+    "startMs": 4738,
+    "endMs": 5062,
+    "timestampMs": 4900,
     "confidence": 1
   },
   {
-    "text": " kode?",
-    "startMs": 6674,
-    "endMs": 7120,
-    "timestampMs": 6897,
+    "text": " kode",
+    "startMs": 5062,
+    "endMs": 5538,
+    "timestampMs": 5300,
     "confidence": 1
   },
   {
     "text": " Saat",
-    "startMs": 7120,
-    "endMs": 7428,
-    "timestampMs": 7274,
-    "confidence": 1
-  },
-  {
-    "text": " ini,",
-    "startMs": 7428,
-    "endMs": 7797,
-    "timestampMs": 7613,
-    "confidence": 1
-  },
-  {
-    "text": " video",
-    "startMs": 7797,
-    "endMs": 8181,
-    "timestampMs": 7989,
-    "confidence": 1
-  },
-  {
-    "text": " tidak",
-    "startMs": 8181,
-    "endMs": 8565,
-    "timestampMs": 8373,
-    "confidence": 1
-  },
-  {
-    "text": " lagi",
-    "startMs": 8565,
-    "endMs": 8873,
-    "timestampMs": 8719,
-    "confidence": 1
-  },
-  {
-    "text": " sekadar",
-    "startMs": 8873,
-    "endMs": 9411,
-    "timestampMs": 9142,
-    "confidence": 1
-  },
-  {
-    "text": " media",
-    "startMs": 9411,
-    "endMs": 9795,
-    "timestampMs": 9603,
-    "confidence": 1
-  },
-  {
-    "text": " hiburan.",
-    "startMs": 9795,
-    "endMs": 10471,
-    "timestampMs": 10133,
-    "confidence": 1
-  },
-  {
-    "text": " Perusahaan",
-    "startMs": 10726,
-    "endMs": 11461,
-    "timestampMs": 11094,
-    "confidence": 1
-  },
-  {
-    "text": " dan",
-    "startMs": 11461,
-    "endMs": 11682,
-    "timestampMs": 11572,
-    "confidence": 1
-  },
-  {
-    "text": " kreator",
-    "startMs": 11682,
-    "endMs": 12197,
-    "timestampMs": 11940,
-    "confidence": 1
-  },
-  {
-    "text": " membutuhkan",
-    "startMs": 12197,
-    "endMs": 13006,
-    "timestampMs": 12602,
-    "confidence": 1
-  },
-  {
-    "text": " video",
-    "startMs": 13006,
-    "endMs": 13374,
-    "timestampMs": 13190,
-    "confidence": 1
-  },
-  {
-    "text": " setiap",
-    "startMs": 13374,
-    "endMs": 13815,
-    "timestampMs": 13595,
-    "confidence": 1
-  },
-  {
-    "text": " hari",
-    "startMs": 13815,
-    "endMs": 14109,
-    "timestampMs": 13962,
-    "confidence": 1
-  },
-  {
-    "text": " untuk",
-    "startMs": 14109,
-    "endMs": 14477,
-    "timestampMs": 14293,
-    "confidence": 1
-  },
-  {
-    "text": " komunikasi",
-    "startMs": 14477,
-    "endMs": 15212,
-    "timestampMs": 14845,
-    "confidence": 1
-  },
-  {
-    "text": " bisnis,",
-    "startMs": 15212,
-    "endMs": 15785,
-    "timestampMs": 15499,
-    "confidence": 1
-  },
-  {
-    "text": " digital",
-    "startMs": 15785,
-    "endMs": 16300,
-    "timestampMs": 16043,
-    "confidence": 1
-  },
-  {
-    "text": " marketing,",
-    "startMs": 16300,
-    "endMs": 17094,
-    "timestampMs": 16697,
-    "confidence": 1
-  },
-  {
-    "text": " edukasi",
-    "startMs": 17094,
-    "endMs": 17609,
-    "timestampMs": 17352,
-    "confidence": 1
-  },
-  {
-    "text": " digital,",
-    "startMs": 17609,
-    "endMs": 18256,
-    "timestampMs": 17933,
-    "confidence": 1
-  },
-  {
-    "text": " visualisasi",
-    "startMs": 18256,
-    "endMs": 19065,
-    "timestampMs": 18661,
-    "confidence": 1
-  },
-  {
-    "text": " data,",
-    "startMs": 19065,
-    "endMs": 19491,
-    "timestampMs": 19278,
-    "confidence": 1
-  },
-  {
-    "text": " hingga",
-    "startMs": 19491,
-    "endMs": 19932,
-    "timestampMs": 19712,
-    "confidence": 1
-  },
-  {
-    "text": " personalisasi",
-    "startMs": 19932,
-    "endMs": 20888,
-    "timestampMs": 20410,
-    "confidence": 1
-  },
-  {
-    "text": " konten.",
-    "startMs": 20888,
-    "endMs": 21460,
-    "timestampMs": 21174,
-    "confidence": 1
-  },
-  {
-    "text": " Di",
-    "startMs": 21871,
-    "endMs": 22023,
-    "timestampMs": 21947,
-    "confidence": 1
-  },
-  {
-    "text": " sisi",
-    "startMs": 22023,
-    "endMs": 22328,
-    "timestampMs": 22176,
-    "confidence": 1
-  },
-  {
-    "text": " lain,",
-    "startMs": 22328,
-    "endMs": 22770,
-    "timestampMs": 22549,
-    "confidence": 1
-  },
-  {
-    "text": " developer",
-    "startMs": 22770,
-    "endMs": 23456,
-    "timestampMs": 23113,
-    "confidence": 1
-  },
-  {
-    "text": " sudah",
-    "startMs": 23456,
-    "endMs": 23837,
-    "timestampMs": 23647,
-    "confidence": 1
-  },
-  {
-    "text": " terbiasa",
-    "startMs": 23837,
-    "endMs": 24447,
-    "timestampMs": 24142,
-    "confidence": 1
-  },
-  {
-    "text": " membangun",
-    "startMs": 24447,
-    "endMs": 25133,
-    "timestampMs": 24790,
-    "confidence": 1
-  },
-  {
-    "text": " sistem",
-    "startMs": 25133,
-    "endMs": 25590,
-    "timestampMs": 25362,
-    "confidence": 1
-  },
-  {
-    "text": " yang",
-    "startMs": 25590,
-    "endMs": 25895,
-    "timestampMs": 25743,
-    "confidence": 1
-  },
-  {
-    "text": " dinamis",
-    "startMs": 25895,
-    "endMs": 26429,
-    "timestampMs": 26162,
-    "confidence": 1
-  },
-  {
-    "text": " dan",
-    "startMs": 26429,
-    "endMs": 26658,
-    "timestampMs": 26544,
-    "confidence": 1
-  },
-  {
-    "text": " terhubung",
-    "startMs": 26658,
-    "endMs": 27344,
-    "timestampMs": 27001,
-    "confidence": 1
-  },
-  {
-    "text": " ke",
-    "startMs": 27344,
-    "endMs": 27496,
-    "timestampMs": 27420,
-    "confidence": 1
-  },
-  {
-    "text": " data.",
-    "startMs": 27496,
-    "endMs": 27938,
-    "timestampMs": 27717,
-    "confidence": 1
-  },
-  {
-    "text": " Dari",
-    "startMs": 27938,
-    "endMs": 28243,
-    "timestampMs": 28091,
-    "confidence": 1
-  },
-  {
-    "text": " titik",
-    "startMs": 28243,
-    "endMs": 28624,
-    "timestampMs": 28434,
-    "confidence": 1
-  },
-  {
-    "text": " inilah",
-    "startMs": 28624,
-    "endMs": 29081,
-    "timestampMs": 28853,
-    "confidence": 1
-  },
-  {
-    "text": " muncul",
-    "startMs": 29081,
-    "endMs": 29538,
-    "timestampMs": 29310,
-    "confidence": 1
-  },
-  {
-    "text": " pertanyaan",
-    "startMs": 29538,
-    "endMs": 30300,
-    "timestampMs": 29919,
-    "confidence": 1
-  },
-  {
-    "text": " besar:",
-    "startMs": 30300,
-    "endMs": 30822,
-    "timestampMs": 30561,
-    "confidence": 1
-  },
-  {
-    "text": " Can",
-    "startMs": 31108,
-    "endMs": 31286,
-    "timestampMs": 31197,
-    "confidence": 1
-  },
-  {
-    "text": " we",
-    "startMs": 31286,
-    "endMs": 31405,
-    "timestampMs": 31346,
-    "confidence": 1
-  },
-  {
-    "text": " create",
-    "startMs": 31405,
-    "endMs": 31761,
-    "timestampMs": 31583,
-    "confidence": 1
-  },
-  {
-    "text": " videos",
-    "startMs": 31761,
-    "endMs": 32117,
-    "timestampMs": 31939,
-    "confidence": 1
-  },
-  {
-    "text": " with",
-    "startMs": 32117,
-    "endMs": 32354,
-    "timestampMs": 32236,
-    "confidence": 1
-  },
-  {
-    "text": " code?",
-    "startMs": 32354,
-    "endMs": 32696,
-    "timestampMs": 32525,
-    "confidence": 1
-  },
-  {
-    "text": " Pertanyaan",
-    "startMs": 33160,
-    "endMs": 33903,
-    "timestampMs": 33532,
+    "startMs": 6375,
+    "endMs": 6688,
+    "timestampMs": 6532,
     "confidence": 1
   },
   {
     "text": " ini",
-    "startMs": 33903,
-    "endMs": 34126,
-    "timestampMs": 34015,
-    "confidence": 1
-  },
-  {
-    "text": " menjadi",
-    "startMs": 34126,
-    "endMs": 34646,
-    "timestampMs": 34386,
-    "confidence": 1
-  },
-  {
-    "text": " semakin",
-    "startMs": 34646,
-    "endMs": 35166,
-    "timestampMs": 34906,
-    "confidence": 1
-  },
-  {
-    "text": " penting",
-    "startMs": 35166,
-    "endMs": 35686,
-    "timestampMs": 35426,
-    "confidence": 1
-  },
-  {
-    "text": " ketika",
-    "startMs": 35686,
-    "endMs": 36132,
-    "timestampMs": 35909,
-    "confidence": 1
-  },
-  {
-    "text": " kita",
-    "startMs": 36132,
-    "endMs": 36429,
-    "timestampMs": 36281,
-    "confidence": 1
-  },
-  {
-    "text": " melihat",
-    "startMs": 36429,
-    "endMs": 36949,
-    "timestampMs": 36689,
-    "confidence": 1
-  },
-  {
-    "text": " tantangan",
-    "startMs": 36949,
-    "endMs": 37618,
-    "timestampMs": 37284,
-    "confidence": 1
-  },
-  {
-    "text": " nyata",
-    "startMs": 37618,
-    "endMs": 37990,
-    "timestampMs": 37804,
-    "confidence": 1
-  },
-  {
-    "text": " dalam",
-    "startMs": 37990,
-    "endMs": 38362,
-    "timestampMs": 38176,
-    "confidence": 1
-  },
-  {
-    "text": " produksi",
-    "startMs": 38362,
-    "endMs": 38957,
-    "timestampMs": 38660,
+    "startMs": 6688,
+    "endMs": 7150,
+    "timestampMs": 6919,
     "confidence": 1
   },
   {
     "text": " video",
-    "startMs": 38957,
-    "endMs": 39329,
-    "timestampMs": 39143,
+    "startMs": 7438,
+    "endMs": 7762,
+    "timestampMs": 7600,
     "confidence": 1
   },
   {
-    "text": " konvensional.",
-    "startMs": 39329,
-    "endMs": 40357,
-    "timestampMs": 39843,
+    "text": " tidak",
+    "startMs": 7762,
+    "endMs": 7988,
+    "timestampMs": 7875,
+    "confidence": 1
+  },
+  {
+    "text": " lagi",
+    "startMs": 7988,
+    "endMs": 8225,
+    "timestampMs": 8107,
+    "confidence": 1
+  },
+  {
+    "text": " sekadar",
+    "startMs": 8225,
+    "endMs": 8600,
+    "timestampMs": 8413,
+    "confidence": 1
+  },
+  {
+    "text": " media",
+    "startMs": 8600,
+    "endMs": 8900,
+    "timestampMs": 8750,
+    "confidence": 1
+  },
+  {
+    "text": " hiburan",
+    "startMs": 8900,
+    "endMs": 9512,
+    "timestampMs": 9206,
+    "confidence": 1
+  },
+  {
+    "text": " Perusahaan",
+    "startMs": 10362,
+    "endMs": 10888,
+    "timestampMs": 10625,
+    "confidence": 1
+  },
+  {
+    "text": " dan",
+    "startMs": 10888,
+    "endMs": 11025,
+    "timestampMs": 10957,
+    "confidence": 1
+  },
+  {
+    "text": " kreator",
+    "startMs": 11025,
+    "endMs": 11362,
+    "timestampMs": 11194,
+    "confidence": 1
+  },
+  {
+    "text": " membutuhkan",
+    "startMs": 11362,
+    "endMs": 11812,
+    "timestampMs": 11587,
+    "confidence": 1
+  },
+  {
+    "text": " video",
+    "startMs": 11812,
+    "endMs": 12150,
+    "timestampMs": 11981,
+    "confidence": 1
+  },
+  {
+    "text": " setiap",
+    "startMs": 12150,
+    "endMs": 12475,
+    "timestampMs": 12313,
+    "confidence": 1
+  },
+  {
+    "text": " hari",
+    "startMs": 12475,
+    "endMs": 12725,
+    "timestampMs": 12600,
+    "confidence": 1
+  },
+  {
+    "text": " untuk",
+    "startMs": 12725,
+    "endMs": 12938,
+    "timestampMs": 12832,
+    "confidence": 1
+  },
+  {
+    "text": " komunikasi",
+    "startMs": 12938,
+    "endMs": 13438,
+    "timestampMs": 13188,
+    "confidence": 1
+  },
+  {
+    "text": " bisnis",
+    "startMs": 13438,
+    "endMs": 14025,
+    "timestampMs": 13732,
+    "confidence": 1
+  },
+  {
+    "text": " digital",
+    "startMs": 14288,
+    "endMs": 14700,
+    "timestampMs": 14494,
+    "confidence": 1
+  },
+  {
+    "text": " marketing",
+    "startMs": 14700,
+    "endMs": 15300,
+    "timestampMs": 15000,
+    "confidence": 1
+  },
+  {
+    "text": " edukasi",
+    "startMs": 15562,
+    "endMs": 16038,
+    "timestampMs": 15800,
+    "confidence": 1
+  },
+  {
+    "text": " digital",
+    "startMs": 16038,
+    "endMs": 16675,
+    "timestampMs": 16357,
+    "confidence": 1
+  },
+  {
+    "text": " visualisasi",
+    "startMs": 16900,
+    "endMs": 17600,
+    "timestampMs": 17250,
+    "confidence": 1
+  },
+  {
+    "text": " data",
+    "startMs": 17600,
+    "endMs": 18112,
+    "timestampMs": 17856,
+    "confidence": 1
+  },
+  {
+    "text": " hingga",
+    "startMs": 18312,
+    "endMs": 18612,
+    "timestampMs": 18462,
+    "confidence": 1
+  },
+  {
+    "text": " personalisasi",
+    "startMs": 18612,
+    "endMs": 19338,
+    "timestampMs": 18975,
+    "confidence": 1
+  },
+  {
+    "text": " konten",
+    "startMs": 19338,
+    "endMs": 19912,
+    "timestampMs": 19625,
+    "confidence": 1
+  },
+  {
+    "text": " Di",
+    "startMs": 20762,
+    "endMs": 20888,
+    "timestampMs": 20825,
+    "confidence": 1
+  },
+  {
+    "text": " sisi",
+    "startMs": 20888,
+    "endMs": 21150,
+    "timestampMs": 21019,
+    "confidence": 1
+  },
+  {
+    "text": " lain",
+    "startMs": 21150,
+    "endMs": 21612,
+    "timestampMs": 21381,
+    "confidence": 1
+  },
+  {
+    "text": " developer",
+    "startMs": 21912,
+    "endMs": 22400,
+    "timestampMs": 22156,
+    "confidence": 1
+  },
+  {
+    "text": " sudah",
+    "startMs": 22400,
+    "endMs": 22625,
+    "timestampMs": 22513,
+    "confidence": 1
+  },
+  {
+    "text": " terbiasa",
+    "startMs": 22625,
+    "endMs": 23038,
+    "timestampMs": 22832,
+    "confidence": 1
+  },
+  {
+    "text": " membangun",
+    "startMs": 23038,
+    "endMs": 23388,
+    "timestampMs": 23213,
+    "confidence": 1
+  },
+  {
+    "text": " sistem",
+    "startMs": 23388,
+    "endMs": 23738,
+    "timestampMs": 23563,
+    "confidence": 1
+  },
+  {
+    "text": " yang",
+    "startMs": 23738,
+    "endMs": 23875,
+    "timestampMs": 23807,
+    "confidence": 1
+  },
+  {
+    "text": " dinamis",
+    "startMs": 23875,
+    "endMs": 24388,
+    "timestampMs": 24132,
+    "confidence": 1
+  },
+  {
+    "text": " dan",
+    "startMs": 24388,
+    "endMs": 24562,
+    "timestampMs": 24475,
+    "confidence": 1
+  },
+  {
+    "text": " terhubung",
+    "startMs": 24562,
+    "endMs": 25000,
+    "timestampMs": 24781,
+    "confidence": 1
+  },
+  {
+    "text": " ke",
+    "startMs": 25000,
+    "endMs": 25062,
+    "timestampMs": 25031,
+    "confidence": 1
+  },
+  {
+    "text": " data",
+    "startMs": 25062,
+    "endMs": 25588,
+    "timestampMs": 25325,
+    "confidence": 1
+  },
+  {
+    "text": " Dari",
+    "startMs": 26425,
+    "endMs": 26675,
+    "timestampMs": 26550,
+    "confidence": 1
+  },
+  {
+    "text": " titik",
+    "startMs": 26675,
+    "endMs": 26938,
+    "timestampMs": 26807,
+    "confidence": 1
+  },
+  {
+    "text": " inilah",
+    "startMs": 26938,
+    "endMs": 27212,
+    "timestampMs": 27075,
+    "confidence": 1
+  },
+  {
+    "text": " muncul",
+    "startMs": 27212,
+    "endMs": 27512,
+    "timestampMs": 27362,
+    "confidence": 1
+  },
+  {
+    "text": " pertanyaan",
+    "startMs": 27512,
+    "endMs": 27950,
+    "timestampMs": 27731,
+    "confidence": 1
+  },
+  {
+    "text": " besar",
+    "startMs": 27950,
+    "endMs": 28438,
+    "timestampMs": 28194,
+    "confidence": 1
+  },
+  {
+    "text": " Can",
+    "startMs": 28725,
+    "endMs": 28900,
+    "timestampMs": 28813,
+    "confidence": 1
+  },
+  {
+    "text": " we",
+    "startMs": 28900,
+    "endMs": 29000,
+    "timestampMs": 28950,
+    "confidence": 1
+  },
+  {
+    "text": " create",
+    "startMs": 29000,
+    "endMs": 29312,
+    "timestampMs": 29156,
+    "confidence": 1
+  },
+  {
+    "text": " videos",
+    "startMs": 29312,
+    "endMs": 29700,
+    "timestampMs": 29506,
+    "confidence": 1
+  },
+  {
+    "text": " with",
+    "startMs": 29700,
+    "endMs": 29862,
+    "timestampMs": 29781,
+    "confidence": 1
+  },
+  {
+    "text": " code",
+    "startMs": 29862,
+    "endMs": 30275,
+    "timestampMs": 30069,
+    "confidence": 1
+  },
+  {
+    "text": " Pertanyaan",
+    "startMs": 31112,
+    "endMs": 31575,
+    "timestampMs": 31344,
+    "confidence": 1
+  },
+  {
+    "text": " ini",
+    "startMs": 31575,
+    "endMs": 31825,
+    "timestampMs": 31700,
+    "confidence": 1
+  },
+  {
+    "text": " menjadi",
+    "startMs": 31825,
+    "endMs": 32138,
+    "timestampMs": 31982,
+    "confidence": 1
+  },
+  {
+    "text": " semakin",
+    "startMs": 32138,
+    "endMs": 32462,
+    "timestampMs": 32300,
+    "confidence": 1
+  },
+  {
+    "text": " penting",
+    "startMs": 32462,
+    "endMs": 32838,
+    "timestampMs": 32650,
+    "confidence": 1
+  },
+  {
+    "text": " ketika",
+    "startMs": 32838,
+    "endMs": 33112,
+    "timestampMs": 32975,
+    "confidence": 1
+  },
+  {
+    "text": " kita",
+    "startMs": 33112,
+    "endMs": 33338,
+    "timestampMs": 33225,
+    "confidence": 1
+  },
+  {
+    "text": " melihat",
+    "startMs": 33338,
+    "endMs": 33662,
+    "timestampMs": 33500,
+    "confidence": 1
+  },
+  {
+    "text": " tantangan",
+    "startMs": 33662,
+    "endMs": 34025,
+    "timestampMs": 33844,
+    "confidence": 1
+  },
+  {
+    "text": " nyata",
+    "startMs": 34025,
+    "endMs": 34375,
+    "timestampMs": 34200,
+    "confidence": 1
+  },
+  {
+    "text": " dalam",
+    "startMs": 34375,
+    "endMs": 34612,
+    "timestampMs": 34494,
+    "confidence": 1
+  },
+  {
+    "text": " produksi",
+    "startMs": 34612,
+    "endMs": 35038,
+    "timestampMs": 34825,
+    "confidence": 1
+  },
+  {
+    "text": " video",
+    "startMs": 35038,
+    "endMs": 35388,
+    "timestampMs": 35213,
+    "confidence": 1
+  },
+  {
+    "text": " konvensional",
+    "startMs": 35388,
+    "endMs": 36288,
+    "timestampMs": 35838,
     "confidence": 1
   }
 ]

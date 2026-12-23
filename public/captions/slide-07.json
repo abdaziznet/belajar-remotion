@@ -1,898 +1,905 @@
 [
   {
     "text": "Remotion",
-    "startMs": 0,
+    "startMs": 100,
     "endMs": 600,
-    "timestampMs": 300,
+    "timestampMs": 350,
     "confidence": 1
   },
   {
     "text": " dirancang",
     "startMs": 600,
-    "endMs": 1276,
-    "timestampMs": 938,
+    "endMs": 1050,
+    "timestampMs": 825,
     "confidence": 1
   },
   {
     "text": " agar",
-    "startMs": 1276,
-    "endMs": 1576,
-    "timestampMs": 1426,
+    "startMs": 1050,
+    "endMs": 1275,
+    "timestampMs": 1163,
     "confidence": 1
   },
   {
     "text": " langsung",
-    "startMs": 1576,
-    "endMs": 2176,
-    "timestampMs": 1876,
+    "startMs": 1275,
+    "endMs": 1600,
+    "timestampMs": 1438,
     "confidence": 1
   },
   {
     "text": " menyatu",
-    "startMs": 2176,
-    "endMs": 2701,
-    "timestampMs": 2439,
+    "startMs": 1600,
+    "endMs": 1950,
+    "timestampMs": 1775,
     "confidence": 1
   },
   {
     "text": " dengan",
-    "startMs": 2701,
-    "endMs": 3151,
-    "timestampMs": 2926,
+    "startMs": 1950,
+    "endMs": 2175,
+    "timestampMs": 2063,
     "confidence": 1
   },
   {
     "text": " ekosistem",
-    "startMs": 3151,
-    "endMs": 3827,
-    "timestampMs": 3489,
+    "startMs": 2175,
+    "endMs": 2738,
+    "timestampMs": 2457,
     "confidence": 1
   },
   {
     "text": " yang",
-    "startMs": 3827,
-    "endMs": 4127,
-    "timestampMs": 3977,
+    "startMs": 2738,
+    "endMs": 2888,
+    "timestampMs": 2813,
     "confidence": 1
   },
   {
     "text": " sudah",
-    "startMs": 4127,
-    "endMs": 4502,
-    "timestampMs": 4315,
+    "startMs": 2888,
+    "endMs": 3125,
+    "timestampMs": 3007,
     "confidence": 1
   },
   {
     "text": " dipakai",
-    "startMs": 4502,
-    "endMs": 5027,
-    "timestampMs": 4765,
+    "startMs": 3125,
+    "endMs": 3500,
+    "timestampMs": 3313,
     "confidence": 1
   },
   {
     "text": " developer",
-    "startMs": 5027,
-    "endMs": 5703,
-    "timestampMs": 5365,
+    "startMs": 3500,
+    "endMs": 3950,
+    "timestampMs": 3725,
     "confidence": 1
   },
   {
-    "text": " sehari-hari.",
-    "startMs": 5703,
-    "endMs": 6664,
-    "timestampMs": 6184,
+    "text": " sehari-hari",
+    "startMs": 3950,
+    "endMs": 4700,
+    "timestampMs": 4325,
     "confidence": 1
   },
   {
     "text": " Di",
-    "startMs": 6664,
-    "endMs": 6814,
-    "timestampMs": 6739,
+    "startMs": 5550,
+    "endMs": 5700,
+    "timestampMs": 5625,
     "confidence": 1
   },
   {
     "text": " sisi",
-    "startMs": 6814,
-    "endMs": 7114,
-    "timestampMs": 6964,
+    "startMs": 5700,
+    "endMs": 5975,
+    "timestampMs": 5838,
     "confidence": 1
   },
   {
     "text": " Core",
-    "startMs": 7114,
-    "endMs": 7414,
-    "timestampMs": 7264,
+    "startMs": 5975,
+    "endMs": 6138,
+    "timestampMs": 6057,
     "confidence": 1
   },
   {
     "text": " Development",
-    "startMs": 7414,
-    "endMs": 8240,
-    "timestampMs": 7827,
+    "startMs": 6138,
+    "endMs": 6675,
+    "timestampMs": 6407,
     "confidence": 1
   },
   {
     "text": " ada",
-    "startMs": 8240,
-    "endMs": 8465,
-    "timestampMs": 8353,
-    "confidence": 1
-  },
-  {
-    "text": " React,",
-    "startMs": 8465,
-    "endMs": 8975,
-    "timestampMs": 8720,
-    "confidence": 1
-  },
-  {
-    "text": " TypeScript,",
-    "startMs": 8975,
-    "endMs": 9861,
-    "timestampMs": 9418,
-    "confidence": 1
-  },
-  {
-    "text": " HTML,",
-    "startMs": 9861,
-    "endMs": 10296,
-    "timestampMs": 10079,
-    "confidence": 1
-  },
-  {
-    "text": " CSS,",
-    "startMs": 10296,
-    "endMs": 10656,
-    "timestampMs": 10476,
-    "confidence": 1
-  },
-  {
-    "text": " SVG,",
-    "startMs": 10656,
-    "endMs": 11016,
-    "timestampMs": 10836,
-    "confidence": 1
-  },
-  {
-    "text": " dan",
-    "startMs": 11016,
-    "endMs": 11241,
-    "timestampMs": 11129,
-    "confidence": 1
-  },
-  {
-    "text": " Canvas.",
-    "startMs": 11241,
-    "endMs": 11826,
-    "timestampMs": 11534,
-    "confidence": 1
-  },
-  {
-    "text": " Untuk",
-    "startMs": 11826,
-    "endMs": 12201,
-    "timestampMs": 12014,
-    "confidence": 1
-  },
-  {
-    "text": " grafis",
-    "startMs": 12201,
-    "endMs": 12651,
-    "timestampMs": 12426,
-    "confidence": 1
-  },
-  {
-    "text": " lanjutan",
-    "startMs": 12651,
-    "endMs": 13251,
-    "timestampMs": 12951,
-    "confidence": 1
-  },
-  {
-    "text": " dan",
-    "startMs": 13251,
-    "endMs": 13476,
-    "timestampMs": 13364,
-    "confidence": 1
-  },
-  {
-    "text": " 3D,",
-    "startMs": 13476,
-    "endMs": 13766,
-    "timestampMs": 13621,
-    "confidence": 1
-  },
-  {
-    "text": " kita",
-    "startMs": 14245,
-    "endMs": 14554,
-    "timestampMs": 14400,
-    "confidence": 1
-  },
-  {
-    "text": " bisa",
-    "startMs": 14554,
-    "endMs": 14863,
-    "timestampMs": 14709,
-    "confidence": 1
-  },
-  {
-    "text": " menggabungkannya",
-    "startMs": 14863,
-    "endMs": 16100,
-    "timestampMs": 15482,
-    "confidence": 1
-  },
-  {
-    "text": " dengan",
-    "startMs": 16100,
-    "endMs": 16564,
-    "timestampMs": 16332,
-    "confidence": 1
-  },
-  {
-    "text": " library",
-    "startMs": 16564,
-    "endMs": 17105,
-    "timestampMs": 16835,
-    "confidence": 1
-  },
-  {
-    "text": " pihak",
-    "startMs": 17105,
-    "endMs": 17491,
-    "timestampMs": 17298,
-    "confidence": 1
-  },
-  {
-    "text": " ketiga",
-    "startMs": 17491,
-    "endMs": 17955,
-    "timestampMs": 17723,
-    "confidence": 1
-  },
-  {
-    "text": " seperti",
-    "startMs": 17955,
-    "endMs": 18496,
-    "timestampMs": 18226,
-    "confidence": 1
-  },
-  {
-    "text": " Three.js,",
-    "startMs": 18496,
-    "endMs": 19176,
-    "timestampMs": 18836,
+    "startMs": 6675,
+    "endMs": 6900,
+    "timestampMs": 6788,
     "confidence": 1
   },
   {
     "text": " React",
-    "startMs": 19176,
-    "endMs": 19562,
-    "timestampMs": 19369,
+    "startMs": 6900,
+    "endMs": 7312,
+    "timestampMs": 7106,
     "confidence": 1
   },
   {
-    "text": " Three",
-    "startMs": 19562,
-    "endMs": 19948,
-    "timestampMs": 19755,
+    "text": " TypeScript",
+    "startMs": 7538,
+    "endMs": 8138,
+    "timestampMs": 7838,
     "confidence": 1
   },
   {
-    "text": " Fiber,",
-    "startMs": 19948,
-    "endMs": 20474,
-    "timestampMs": 20211,
+    "text": " HTML",
+    "startMs": 8338,
+    "endMs": 9100,
+    "timestampMs": 8719,
     "confidence": 1
   },
   {
-    "text": " atau",
-    "startMs": 20474,
-    "endMs": 20783,
-    "timestampMs": 20629,
+    "text": " CSS",
+    "startMs": 9350,
+    "endMs": 10075,
+    "timestampMs": 9713,
     "confidence": 1
   },
   {
-    "text": " Lottie,",
-    "startMs": 20783,
-    "endMs": 21386,
-    "timestampMs": 21085,
-    "confidence": 1
-  },
-  {
-    "text": " bahkan",
-    "startMs": 21386,
-    "endMs": 21850,
-    "timestampMs": 21618,
-    "confidence": 1
-  },
-  {
-    "text": " ikon",
-    "startMs": 21850,
-    "endMs": 22159,
-    "timestampMs": 22005,
-    "confidence": 1
-  },
-  {
-    "text": " 3D",
-    "startMs": 22159,
-    "endMs": 22314,
-    "timestampMs": 22237,
-    "confidence": 1
-  },
-  {
-    "text": " di",
-    "startMs": 22314,
-    "endMs": 22469,
-    "timestampMs": 22392,
-    "confidence": 1
-  },
-  {
-    "text": " slide",
-    "startMs": 22469,
-    "endMs": 22855,
-    "timestampMs": 22662,
-    "confidence": 1
-  },
-  {
-    "text": " pembuka",
-    "startMs": 22855,
-    "endMs": 23396,
-    "timestampMs": 23126,
-    "confidence": 1
-  },
-  {
-    "text": " tadi",
-    "startMs": 23396,
-    "endMs": 23705,
-    "timestampMs": 23551,
-    "confidence": 1
-  },
-  {
-    "text": " dibangun",
-    "startMs": 23705,
-    "endMs": 24323,
-    "timestampMs": 24014,
-    "confidence": 1
-  },
-  {
-    "text": " dengan",
-    "startMs": 24323,
-    "endMs": 24787,
-    "timestampMs": 24555,
-    "confidence": 1
-  },
-  {
-    "text": " integrasi",
-    "startMs": 24787,
-    "endMs": 25483,
-    "timestampMs": 25135,
-    "confidence": 1
-  },
-  {
-    "text": " ini.",
-    "startMs": 25483,
-    "endMs": 25854,
-    "timestampMs": 25669,
-    "confidence": 1
-  },
-  {
-    "text": " Untuk",
-    "startMs": 25854,
-    "endMs": 26240,
-    "timestampMs": 26047,
-    "confidence": 1
-  },
-  {
-    "text": " pengolahan",
-    "startMs": 26240,
-    "endMs": 27013,
-    "timestampMs": 26627,
-    "confidence": 1
-  },
-  {
-    "text": " media,",
-    "startMs": 27013,
-    "endMs": 27539,
-    "timestampMs": 27276,
-    "confidence": 1
-  },
-  {
-    "text": " Remotion",
-    "startMs": 27539,
-    "endMs": 28157,
-    "timestampMs": 27848,
-    "confidence": 1
-  },
-  {
-    "text": " bekerja",
-    "startMs": 28157,
-    "endMs": 28698,
-    "timestampMs": 28428,
-    "confidence": 1
-  },
-  {
-    "text": " berdampingan",
-    "startMs": 28698,
-    "endMs": 29625,
-    "timestampMs": 29162,
-    "confidence": 1
-  },
-  {
-    "text": " dengan",
-    "startMs": 29625,
-    "endMs": 30089,
-    "timestampMs": 29857,
-    "confidence": 1
-  },
-  {
-    "text": " FFmpeg.",
-    "startMs": 30089,
-    "endMs": 30692,
-    "timestampMs": 30391,
-    "confidence": 1
-  },
-  {
-    "text": " Sedangkan",
-    "startMs": 30692,
-    "endMs": 31388,
-    "timestampMs": 31040,
-    "confidence": 1
-  },
-  {
-    "text": " untuk",
-    "startMs": 31388,
-    "endMs": 31774,
-    "timestampMs": 31581,
-    "confidence": 1
-  },
-  {
-    "text": " AI",
-    "startMs": 31774,
-    "endMs": 31929,
-    "timestampMs": 31852,
+    "text": " SVG",
+    "startMs": 10288,
+    "endMs": 11000,
+    "timestampMs": 10644,
     "confidence": 1
   },
   {
     "text": " dan",
-    "startMs": 31929,
-    "endMs": 32161,
-    "timestampMs": 32045,
+    "startMs": 11200,
+    "endMs": 11475,
+    "timestampMs": 11338,
     "confidence": 1
   },
   {
-    "text": " Automation,",
-    "startMs": 32161,
-    "endMs": 33073,
-    "timestampMs": 32617,
+    "text": " Canvas",
+    "startMs": 11475,
+    "endMs": 12125,
+    "timestampMs": 11800,
     "confidence": 1
   },
   {
-    "text": " seperti",
-    "startMs": 33073,
-    "endMs": 33614,
-    "timestampMs": 33344,
+    "text": " Untuk",
+    "startMs": 12975,
+    "endMs": 13225,
+    "timestampMs": 13100,
     "confidence": 1
   },
   {
-    "text": " OpenAI",
-    "startMs": 33614,
-    "endMs": 34078,
-    "timestampMs": 33846,
+    "text": " grafis",
+    "startMs": 13225,
+    "endMs": 13562,
+    "timestampMs": 13394,
     "confidence": 1
   },
   {
-    "text": " API,",
-    "startMs": 34078,
-    "endMs": 34449,
-    "timestampMs": 34264,
+    "text": " lanjutan",
+    "startMs": 13562,
+    "endMs": 14012,
+    "timestampMs": 13787,
     "confidence": 1
   },
   {
-    "text": " Claude",
-    "startMs": 34449,
-    "endMs": 34913,
-    "timestampMs": 34681,
+    "text": " dan",
+    "startMs": 14012,
+    "endMs": 14162,
+    "timestampMs": 14087,
     "confidence": 1
   },
   {
-    "text": " API,",
-    "startMs": 34913,
-    "endMs": 35284,
-    "timestampMs": 35099,
-    "confidence": 1
-  },
-  {
-    "text": " atau",
-    "startMs": 35284,
-    "endMs": 35593,
-    "timestampMs": 35439,
-    "confidence": 1
-  },
-  {
-    "text": " Gemini",
-    "startMs": 35593,
-    "endMs": 36057,
-    "timestampMs": 35825,
-    "confidence": 1
-  },
-  {
-    "text": " API,",
-    "startMs": 36057,
-    "endMs": 36428,
-    "timestampMs": 36243,
-    "confidence": 1
-  },
-  {
-    "text": " perlu",
-    "startMs": 36428,
-    "endMs": 36814,
-    "timestampMs": 36621,
-    "confidence": 1
-  },
-  {
-    "text": " dicatat",
-    "startMs": 36814,
-    "endMs": 37355,
-    "timestampMs": 37085,
-    "confidence": 1
-  },
-  {
-    "text": " bahwa",
-    "startMs": 37355,
-    "endMs": 37741,
-    "timestampMs": 37548,
-    "confidence": 1
-  },
-  {
-    "text": " AI",
-    "startMs": 37741,
-    "endMs": 37896,
-    "timestampMs": 37819,
-    "confidence": 1
-  },
-  {
-    "text": " ini",
-    "startMs": 37896,
-    "endMs": 38128,
-    "timestampMs": 38012,
-    "confidence": 1
-  },
-  {
-    "text": " terhubung",
-    "startMs": 38128,
-    "endMs": 38824,
-    "timestampMs": 38476,
-    "confidence": 1
-  },
-  {
-    "text": " melalui",
-    "startMs": 38824,
-    "endMs": 39365,
-    "timestampMs": 39095,
-    "confidence": 1
-  },
-  {
-    "text": " API",
-    "startMs": 39365,
-    "endMs": 39597,
-    "timestampMs": 39481,
-    "confidence": 1
-  },
-  {
-    "text": " eksternal",
-    "startMs": 39597,
-    "endMs": 40293,
-    "timestampMs": 39945,
-    "confidence": 1
-  },
-  {
-    "text": " untuk",
-    "startMs": 40293,
-    "endMs": 40679,
-    "timestampMs": 40486,
-    "confidence": 1
-  },
-  {
-    "text": " menghasilkan",
-    "startMs": 40679,
-    "endMs": 41606,
-    "timestampMs": 41143,
-    "confidence": 1
-  },
-  {
-    "text": " teks,",
-    "startMs": 41606,
-    "endMs": 42053,
-    "timestampMs": 41830,
-    "confidence": 1
-  },
-  {
-    "text": " gambar,",
-    "startMs": 42326,
-    "endMs": 42901,
-    "timestampMs": 42614,
-    "confidence": 1
-  },
-  {
-    "text": " atau",
-    "startMs": 42901,
-    "endMs": 43196,
-    "timestampMs": 43049,
-    "confidence": 1
-  },
-  {
-    "text": " suara,",
-    "startMs": 43196,
-    "endMs": 43697,
-    "timestampMs": 43447,
-    "confidence": 1
-  },
-  {
-    "text": " bukan",
-    "startMs": 43697,
-    "endMs": 44065,
-    "timestampMs": 43881,
-    "confidence": 1
-  },
-  {
-    "text": " fitur",
-    "startMs": 44065,
-    "endMs": 44433,
-    "timestampMs": 44249,
-    "confidence": 1
-  },
-  {
-    "text": " bawaan",
-    "startMs": 44433,
-    "endMs": 44875,
-    "timestampMs": 44654,
-    "confidence": 1
-  },
-  {
-    "text": " native",
-    "startMs": 44875,
-    "endMs": 45317,
-    "timestampMs": 45096,
-    "confidence": 1
-  },
-  {
-    "text": " Remotion.",
-    "startMs": 45317,
-    "endMs": 46039,
-    "timestampMs": 45678,
-    "confidence": 1
-  },
-  {
-    "text": " Terakhir,",
-    "startMs": 46353,
-    "endMs": 47093,
-    "timestampMs": 46723,
-    "confidence": 1
-  },
-  {
-    "text": " proses",
-    "startMs": 47093,
-    "endMs": 47546,
-    "timestampMs": 47320,
-    "confidence": 1
-  },
-  {
-    "text": " Rendering",
-    "startMs": 47546,
-    "endMs": 48226,
-    "timestampMs": 47886,
-    "confidence": 1
-  },
-  {
-    "text": " dapat",
-    "startMs": 48226,
-    "endMs": 48604,
-    "timestampMs": 48415,
-    "confidence": 1
-  },
-  {
-    "text": " dijalankan",
-    "startMs": 48604,
-    "endMs": 49359,
-    "timestampMs": 48982,
-    "confidence": 1
-  },
-  {
-    "text": " lokal",
-    "startMs": 49359,
-    "endMs": 49737,
-    "timestampMs": 49548,
-    "confidence": 1
-  },
-  {
-    "text": " via",
-    "startMs": 49737,
-    "endMs": 49964,
-    "timestampMs": 49851,
-    "confidence": 1
-  },
-  {
-    "text": " Remotion",
-    "startMs": 49964,
-    "endMs": 50568,
-    "timestampMs": 50266,
-    "confidence": 1
-  },
-  {
-    "text": " CLI",
-    "startMs": 50568,
-    "endMs": 50795,
-    "timestampMs": 50682,
-    "confidence": 1
-  },
-  {
-    "text": " maupun",
-    "startMs": 50795,
-    "endMs": 51248,
-    "timestampMs": 51022,
-    "confidence": 1
-  },
-  {
-    "text": " di",
-    "startMs": 51248,
-    "endMs": 51399,
-    "timestampMs": 51324,
-    "confidence": 1
-  },
-  {
-    "text": " cloud",
-    "startMs": 51399,
-    "endMs": 51777,
-    "timestampMs": 51588,
-    "confidence": 1
-  },
-  {
-    "text": " lewat",
-    "startMs": 51777,
-    "endMs": 52155,
-    "timestampMs": 51966,
-    "confidence": 1
-  },
-  {
-    "text": " Remotion",
-    "startMs": 52155,
-    "endMs": 52759,
-    "timestampMs": 52457,
-    "confidence": 1
-  },
-  {
-    "text": " Lambda.",
-    "startMs": 52759,
-    "endMs": 53348,
-    "timestampMs": 53054,
-    "confidence": 1
-  },
-  {
-    "text": " Sekarang",
-    "startMs": 53348,
-    "endMs": 53952,
-    "timestampMs": 53650,
-    "confidence": 1
-  },
-  {
-    "text": " mari",
-    "startMs": 53952,
-    "endMs": 54254,
-    "timestampMs": 54103,
+    "text": " 3D",
+    "startMs": 14162,
+    "endMs": 14812,
+    "timestampMs": 14487,
     "confidence": 1
   },
   {
     "text": " kita",
-    "startMs": 54254,
-    "endMs": 54556,
-    "timestampMs": 54405,
+    "startMs": 15088,
+    "endMs": 15325,
+    "timestampMs": 15207,
     "confidence": 1
   },
   {
-    "text": " lihat",
-    "startMs": 54556,
-    "endMs": 54934,
-    "timestampMs": 54745,
+    "text": " bisa",
+    "startMs": 15325,
+    "endMs": 15538,
+    "timestampMs": 15432,
+    "confidence": 1
+  },
+  {
+    "text": " menggabungkannya",
+    "startMs": 15538,
+    "endMs": 16162,
+    "timestampMs": 15850,
+    "confidence": 1
+  },
+  {
+    "text": " dengan",
+    "startMs": 16162,
+    "endMs": 16362,
+    "timestampMs": 16262,
+    "confidence": 1
+  },
+  {
+    "text": " library",
+    "startMs": 16362,
+    "endMs": 16675,
+    "timestampMs": 16519,
+    "confidence": 1
+  },
+  {
+    "text": " pihak",
+    "startMs": 16675,
+    "endMs": 16912,
+    "timestampMs": 16794,
+    "confidence": 1
+  },
+  {
+    "text": " ketiga",
+    "startMs": 16912,
+    "endMs": 17262,
+    "timestampMs": 17087,
     "confidence": 1
   },
   {
     "text": " seperti",
-    "startMs": 54934,
-    "endMs": 55463,
-    "timestampMs": 55199,
+    "startMs": 17262,
+    "endMs": 17625,
+    "timestampMs": 17444,
+    "confidence": 1
+  },
+  {
+    "text": " Three",
+    "startMs": 17625,
+    "endMs": 17850,
+    "timestampMs": 17738,
+    "confidence": 1
+  },
+  {
+    "text": " js",
+    "startMs": 17850,
+    "endMs": 18462,
+    "timestampMs": 18156,
+    "confidence": 1
+  },
+  {
+    "text": " React",
+    "startMs": 18700,
+    "endMs": 18938,
+    "timestampMs": 18819,
+    "confidence": 1
+  },
+  {
+    "text": " Three",
+    "startMs": 18938,
+    "endMs": 19088,
+    "timestampMs": 19013,
+    "confidence": 1
+  },
+  {
+    "text": " Fiber",
+    "startMs": 19088,
+    "endMs": 19600,
+    "timestampMs": 19344,
+    "confidence": 1
+  },
+  {
+    "text": " atau",
+    "startMs": 19825,
+    "endMs": 20088,
+    "timestampMs": 19957,
+    "confidence": 1
+  },
+  {
+    "text": " Lottie",
+    "startMs": 20088,
+    "endMs": 20650,
+    "timestampMs": 20369,
+    "confidence": 1
+  },
+  {
+    "text": " bahkan",
+    "startMs": 20900,
+    "endMs": 21238,
+    "timestampMs": 21069,
+    "confidence": 1
+  },
+  {
+    "text": " ikon",
+    "startMs": 21238,
+    "endMs": 21488,
+    "timestampMs": 21363,
+    "confidence": 1
+  },
+  {
+    "text": " 3D",
+    "startMs": 21488,
+    "endMs": 21912,
+    "timestampMs": 21700,
+    "confidence": 1
+  },
+  {
+    "text": " di",
+    "startMs": 21912,
+    "endMs": 22000,
+    "timestampMs": 21956,
+    "confidence": 1
+  },
+  {
+    "text": " slide",
+    "startMs": 22000,
+    "endMs": 22312,
+    "timestampMs": 22156,
+    "confidence": 1
+  },
+  {
+    "text": " pembuka",
+    "startMs": 22312,
+    "endMs": 22650,
+    "timestampMs": 22481,
+    "confidence": 1
+  },
+  {
+    "text": " tadi",
+    "startMs": 22650,
+    "endMs": 22888,
+    "timestampMs": 22769,
+    "confidence": 1
+  },
+  {
+    "text": " dibangun",
+    "startMs": 22888,
+    "endMs": 23300,
+    "timestampMs": 23094,
+    "confidence": 1
+  },
+  {
+    "text": " dengan",
+    "startMs": 23300,
+    "endMs": 23525,
+    "timestampMs": 23413,
+    "confidence": 1
+  },
+  {
+    "text": " integrasi",
+    "startMs": 23525,
+    "endMs": 23975,
+    "timestampMs": 23750,
+    "confidence": 1
+  },
+  {
+    "text": " ini",
+    "startMs": 23975,
+    "endMs": 24375,
+    "timestampMs": 24175,
+    "confidence": 1
+  },
+  {
+    "text": " Untuk",
+    "startMs": 25225,
+    "endMs": 25475,
+    "timestampMs": 25350,
+    "confidence": 1
+  },
+  {
+    "text": " pengolahan",
+    "startMs": 25475,
+    "endMs": 25875,
+    "timestampMs": 25675,
+    "confidence": 1
+  },
+  {
+    "text": " media",
+    "startMs": 25875,
+    "endMs": 26450,
+    "timestampMs": 26163,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 26750,
+    "endMs": 27225,
+    "timestampMs": 26988,
+    "confidence": 1
+  },
+  {
+    "text": " bekerja",
+    "startMs": 27225,
+    "endMs": 27600,
+    "timestampMs": 27413,
+    "confidence": 1
+  },
+  {
+    "text": " berdampingan",
+    "startMs": 27600,
+    "endMs": 28238,
+    "timestampMs": 27919,
+    "confidence": 1
+  },
+  {
+    "text": " dengan",
+    "startMs": 28238,
+    "endMs": 28538,
+    "timestampMs": 28388,
+    "confidence": 1
+  },
+  {
+    "text": " FFmpeg",
+    "startMs": 28538,
+    "endMs": 29225,
+    "timestampMs": 28882,
+    "confidence": 1
+  },
+  {
+    "text": " Sedangkan",
+    "startMs": 30075,
+    "endMs": 30525,
+    "timestampMs": 30300,
+    "confidence": 1
+  },
+  {
+    "text": " untuk",
+    "startMs": 30525,
+    "endMs": 30762,
+    "timestampMs": 30644,
+    "confidence": 1
+  },
+  {
+    "text": " AI",
+    "startMs": 30762,
+    "endMs": 30975,
+    "timestampMs": 30869,
+    "confidence": 1
+  },
+  {
+    "text": " dan",
+    "startMs": 30975,
+    "endMs": 31138,
+    "timestampMs": 31057,
+    "confidence": 1
+  },
+  {
+    "text": " Automation",
+    "startMs": 31138,
+    "endMs": 31900,
+    "timestampMs": 31519,
+    "confidence": 1
+  },
+  {
+    "text": " seperti",
+    "startMs": 32138,
+    "endMs": 32550,
+    "timestampMs": 32344,
+    "confidence": 1
+  },
+  {
+    "text": " OpenAI",
+    "startMs": 32550,
+    "endMs": 32912,
+    "timestampMs": 32731,
+    "confidence": 1
+  },
+  {
+    "text": " API",
+    "startMs": 32912,
+    "endMs": 33438,
+    "timestampMs": 33175,
+    "confidence": 1
+  },
+  {
+    "text": " Claude",
+    "startMs": 33662,
+    "endMs": 33888,
+    "timestampMs": 33775,
+    "confidence": 1
+  },
+  {
+    "text": " API",
+    "startMs": 33888,
+    "endMs": 34400,
+    "timestampMs": 34144,
+    "confidence": 1
+  },
+  {
+    "text": " atau",
+    "startMs": 34638,
+    "endMs": 34912,
+    "timestampMs": 34775,
+    "confidence": 1
+  },
+  {
+    "text": " Gemini",
+    "startMs": 34912,
+    "endMs": 35188,
+    "timestampMs": 35050,
+    "confidence": 1
+  },
+  {
+    "text": " API",
+    "startMs": 35188,
+    "endMs": 35662,
+    "timestampMs": 35425,
+    "confidence": 1
+  },
+  {
+    "text": " perlu",
+    "startMs": 35950,
+    "endMs": 36188,
+    "timestampMs": 36069,
+    "confidence": 1
+  },
+  {
+    "text": " dicatat",
+    "startMs": 36188,
+    "endMs": 36588,
+    "timestampMs": 36388,
+    "confidence": 1
+  },
+  {
+    "text": " bahwa",
+    "startMs": 36588,
+    "endMs": 36862,
+    "timestampMs": 36725,
+    "confidence": 1
+  },
+  {
+    "text": " AI",
+    "startMs": 36862,
+    "endMs": 36988,
+    "timestampMs": 36925,
+    "confidence": 1
+  },
+  {
+    "text": " ini",
+    "startMs": 36988,
+    "endMs": 37200,
+    "timestampMs": 37094,
+    "confidence": 1
+  },
+  {
+    "text": " terhubung",
+    "startMs": 37200,
+    "endMs": 37625,
+    "timestampMs": 37413,
+    "confidence": 1
+  },
+  {
+    "text": " melalui",
+    "startMs": 37625,
+    "endMs": 37912,
+    "timestampMs": 37769,
+    "confidence": 1
+  },
+  {
+    "text": " API",
+    "startMs": 37912,
+    "endMs": 38100,
+    "timestampMs": 38006,
+    "confidence": 1
+  },
+  {
+    "text": " eksternal",
+    "startMs": 38100,
+    "endMs": 38600,
+    "timestampMs": 38350,
+    "confidence": 1
+  },
+  {
+    "text": " untuk",
+    "startMs": 38600,
+    "endMs": 38800,
+    "timestampMs": 38700,
+    "confidence": 1
+  },
+  {
+    "text": " menghasilkan",
+    "startMs": 38800,
+    "endMs": 39338,
+    "timestampMs": 39069,
+    "confidence": 1
+  },
+  {
+    "text": " teks",
+    "startMs": 39338,
+    "endMs": 39762,
+    "timestampMs": 39550,
+    "confidence": 1
+  },
+  {
+    "text": " gambar",
+    "startMs": 39988,
+    "endMs": 40600,
+    "timestampMs": 40294,
+    "confidence": 1
+  },
+  {
+    "text": " atau",
+    "startMs": 40825,
+    "endMs": 41050,
+    "timestampMs": 40938,
+    "confidence": 1
+  },
+  {
+    "text": " suara",
+    "startMs": 41050,
+    "endMs": 41638,
+    "timestampMs": 41344,
+    "confidence": 1
+  },
+  {
+    "text": " bukan",
+    "startMs": 41850,
+    "endMs": 42138,
+    "timestampMs": 41994,
+    "confidence": 1
+  },
+  {
+    "text": " fitur",
+    "startMs": 42138,
+    "endMs": 42412,
+    "timestampMs": 42275,
+    "confidence": 1
+  },
+  {
+    "text": " bawaan",
+    "startMs": 42412,
+    "endMs": 42750,
+    "timestampMs": 42581,
+    "confidence": 1
+  },
+  {
+    "text": " native",
+    "startMs": 42750,
+    "endMs": 43138,
+    "timestampMs": 42944,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 43138,
+    "endMs": 43788,
+    "timestampMs": 43463,
+    "confidence": 1
+  },
+  {
+    "text": " Terakhir",
+    "startMs": 44625,
+    "endMs": 45225,
+    "timestampMs": 44925,
+    "confidence": 1
+  },
+  {
+    "text": " proses",
+    "startMs": 45512,
+    "endMs": 45850,
+    "timestampMs": 45681,
+    "confidence": 1
+  },
+  {
+    "text": " Rendering",
+    "startMs": 45850,
+    "endMs": 46175,
+    "timestampMs": 46013,
+    "confidence": 1
+  },
+  {
+    "text": " dapat",
+    "startMs": 46175,
+    "endMs": 46400,
+    "timestampMs": 46288,
+    "confidence": 1
+  },
+  {
+    "text": " dijalankan",
+    "startMs": 46400,
+    "endMs": 46900,
+    "timestampMs": 46650,
+    "confidence": 1
+  },
+  {
+    "text": " lokal",
+    "startMs": 46900,
+    "endMs": 47162,
+    "timestampMs": 47031,
+    "confidence": 1
+  },
+  {
+    "text": " via",
+    "startMs": 47162,
+    "endMs": 47362,
+    "timestampMs": 47262,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 47362,
+    "endMs": 47762,
+    "timestampMs": 47562,
+    "confidence": 1
+  },
+  {
+    "text": " CLI",
+    "startMs": 47762,
+    "endMs": 48200,
+    "timestampMs": 47981,
+    "confidence": 1
+  },
+  {
+    "text": " maupun",
+    "startMs": 48200,
+    "endMs": 48575,
+    "timestampMs": 48388,
+    "confidence": 1
+  },
+  {
+    "text": " di",
+    "startMs": 48575,
+    "endMs": 48662,
+    "timestampMs": 48619,
+    "confidence": 1
+  },
+  {
+    "text": " cloud",
+    "startMs": 48662,
+    "endMs": 49000,
+    "timestampMs": 48831,
+    "confidence": 1
+  },
+  {
+    "text": " lewat",
+    "startMs": 49000,
+    "endMs": 49275,
+    "timestampMs": 49138,
+    "confidence": 1
+  },
+  {
+    "text": " Remotion",
+    "startMs": 49275,
+    "endMs": 49725,
+    "timestampMs": 49500,
+    "confidence": 1
+  },
+  {
+    "text": " Lambda",
+    "startMs": 49725,
+    "endMs": 50300,
+    "timestampMs": 50013,
+    "confidence": 1
+  },
+  {
+    "text": " Sekarang",
+    "startMs": 51138,
+    "endMs": 51488,
+    "timestampMs": 51313,
+    "confidence": 1
+  },
+  {
+    "text": " mari",
+    "startMs": 51488,
+    "endMs": 51725,
+    "timestampMs": 51607,
+    "confidence": 1
+  },
+  {
+    "text": " kita",
+    "startMs": 51725,
+    "endMs": 51912,
+    "timestampMs": 51819,
+    "confidence": 1
+  },
+  {
+    "text": " lihat",
+    "startMs": 51912,
+    "endMs": 52138,
+    "timestampMs": 52025,
+    "confidence": 1
+  },
+  {
+    "text": " seperti",
+    "startMs": 52138,
+    "endMs": 52438,
+    "timestampMs": 52288,
     "confidence": 1
   },
   {
     "text": " apa",
-    "startMs": 55463,
-    "endMs": 55690,
-    "timestampMs": 55577,
+    "startMs": 52438,
+    "endMs": 52612,
+    "timestampMs": 52525,
     "confidence": 1
   },
   {
     "text": " alur",
-    "startMs": 55690,
-    "endMs": 55992,
-    "timestampMs": 55841,
+    "startMs": 52612,
+    "endMs": 52800,
+    "timestampMs": 52706,
     "confidence": 1
   },
   {
     "text": " kerja",
-    "startMs": 55992,
-    "endMs": 56370,
-    "timestampMs": 56181,
+    "startMs": 52800,
+    "endMs": 53150,
+    "timestampMs": 52975,
     "confidence": 1
   },
   {
     "text": " nyata",
-    "startMs": 56370,
-    "endMs": 56748,
-    "timestampMs": 56559,
+    "startMs": 53150,
+    "endMs": 53425,
+    "timestampMs": 53288,
     "confidence": 1
   },
   {
     "text": " seorang",
-    "startMs": 56748,
-    "endMs": 57277,
-    "timestampMs": 57013,
+    "startMs": 53425,
+    "endMs": 53712,
+    "timestampMs": 53569,
     "confidence": 1
   },
   {
     "text": " developer",
-    "startMs": 57277,
-    "endMs": 57957,
-    "timestampMs": 57617,
+    "startMs": 53712,
+    "endMs": 54188,
+    "timestampMs": 53950,
     "confidence": 1
   },
   {
     "text": " dari",
-    "startMs": 57957,
-    "endMs": 58259,
-    "timestampMs": 58108,
+    "startMs": 54188,
+    "endMs": 54375,
+    "timestampMs": 54282,
     "confidence": 1
   },
   {
     "text": " menulis",
-    "startMs": 58259,
-    "endMs": 58788,
-    "timestampMs": 58524,
+    "startMs": 54375,
+    "endMs": 54675,
+    "timestampMs": 54525,
     "confidence": 1
   },
   {
     "text": " kode",
-    "startMs": 58788,
-    "endMs": 59090,
-    "timestampMs": 58939,
+    "startMs": 54675,
+    "endMs": 55062,
+    "timestampMs": 54869,
     "confidence": 1
   },
   {
     "text": " sampai",
-    "startMs": 59090,
-    "endMs": 59543,
-    "timestampMs": 59317,
+    "startMs": 55062,
+    "endMs": 55400,
+    "timestampMs": 55231,
     "confidence": 1
   },
   {
     "text": " menjadi",
-    "startMs": 59543,
-    "endMs": 60072,
-    "timestampMs": 59808,
+    "startMs": 55400,
+    "endMs": 55762,
+    "timestampMs": 55581,
     "confidence": 1
   },
   {
     "text": " file",
-    "startMs": 60072,
-    "endMs": 60374,
-    "timestampMs": 60223,
+    "startMs": 55762,
+    "endMs": 56012,
+    "timestampMs": 55887,
     "confidence": 1
   },
   {
-    "text": " video.",
-    "startMs": 60374,
-    "endMs": 60880,
-    "timestampMs": 60627,
+    "text": " video",
+    "startMs": 56012,
+    "endMs": 56562,
+    "timestampMs": 56287,
     "confidence": 1
   }
 ]

@@ -244,6 +244,20 @@ function alignClausesToSegments(clauses, segments) {
  * Preserves leading whitespace on words per @remotion/captions rules.
  */
 function buildCaptionsForSlide(text, audioPath) {
+  const wordTimingsPath = audioPath.replace(/\.mp3$/i, '.words.json');
+  if (fs.existsSync(wordTimingsPath)) {
+    const wordTimings = JSON.parse(fs.readFileSync(wordTimingsPath, 'utf-8'));
+    const captions = wordTimings.map((word, index) => ({
+      text: index === 0 ? word.text : ` ${word.text}`,
+      startMs: word.startMs,
+      endMs: Math.max(word.startMs + 1, word.endMs),
+      timestampMs: Math.round((word.startMs + word.endMs) / 2),
+      confidence: 1,
+    }));
+    const totalMs = captions.at(-1)?.endMs ?? 0;
+    return { totalMs, segmentCount: captions.length, captions, timingSource: 'Edge TTS word boundary' };
+  }
+
   const { totalMs, segments } = getSpeechSegments(audioPath);
   const clauses = splitIntoClauses(text);
   const alignedGroups = alignClausesToSegments(clauses, segments);
@@ -279,7 +293,7 @@ function buildCaptionsForSlide(text, audioPath) {
     });
   }
 
-  return { totalMs, segmentCount: segments.length, captions };
+  return { totalMs, segmentCount: segments.length, captions, timingSource: 'waveform estimate' };
 }
 
 function main() {
@@ -294,7 +308,7 @@ function main() {
       throw new Error(`Audio tidak ditemukan: ${audioPath}`);
     }
 
-    const { totalMs, segmentCount, captions } = buildCaptionsForSlide(
+    const { totalMs, segmentCount, captions, timingSource } = buildCaptionsForSlide(
       slide.text,
       audioPath
     );
@@ -307,7 +321,7 @@ function main() {
     fs.writeFileSync(jsonOut, JSON.stringify(captions, null, 2));
 
     console.log(
-      `[Slide ${slide.slideNumber}] ${slide.id}: ${(totalMs / 1000).toFixed(2)}s | ${segmentCount} segmen suara | ${captions.length} kata -> public/captions/slide-${slide.slideNumber}.json`
+      `[Slide ${slide.slideNumber}] ${slide.id}: ${(totalMs / 1000).toFixed(2)}s | ${segmentCount} timing | ${timingSource} | ${captions.length} kata -> public/captions/slide-${slide.slideNumber}.json`
     );
   }
 

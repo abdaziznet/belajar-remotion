@@ -1,0 +1,427 @@
+[
+  {
+    "text": "Alur",
+    "startMs": 112,
+    "endMs": 338
+  },
+  {
+    "text": "kerjanya",
+    "startMs": 338,
+    "endMs": 775
+  },
+  {
+    "text": "terdiri",
+    "startMs": 775,
+    "endMs": 1150
+  },
+  {
+    "text": "dari",
+    "startMs": 1150,
+    "endMs": 1325
+  },
+  {
+    "text": "lima",
+    "startMs": 1325,
+    "endMs": 1525
+  },
+  {
+    "text": "langkah",
+    "startMs": 1525,
+    "endMs": 1850
+  },
+  {
+    "text": "yang",
+    "startMs": 1850,
+    "endMs": 1975
+  },
+  {
+    "text": "sangat",
+    "startMs": 1975,
+    "endMs": 2225
+  },
+  {
+    "text": "familier",
+    "startMs": 2225,
+    "endMs": 2862
+  },
+  {
+    "text": "Write",
+    "startMs": 3125,
+    "endMs": 3400
+  },
+  {
+    "text": "Components",
+    "startMs": 3400,
+    "endMs": 4125
+  },
+  {
+    "text": "Build",
+    "startMs": 4362,
+    "endMs": 4662
+  },
+  {
+    "text": "Composition",
+    "startMs": 4662,
+    "endMs": 5475
+  },
+  {
+    "text": "Create",
+    "startMs": 5750,
+    "endMs": 6075
+  },
+  {
+    "text": "Animation",
+    "startMs": 6075,
+    "endMs": 6750
+  },
+  {
+    "text": "Preview",
+    "startMs": 7000,
+    "endMs": 7625
+  },
+  {
+    "text": "dan",
+    "startMs": 7812,
+    "endMs": 8075
+  },
+  {
+    "text": "Render",
+    "startMs": 8075,
+    "endMs": 8588
+  },
+  {
+    "text": "Pertama",
+    "startMs": 9438,
+    "endMs": 10075
+  },
+  {
+    "text": "kita",
+    "startMs": 10362,
+    "endMs": 10575
+  },
+  {
+    "text": "menulis",
+    "startMs": 10575,
+    "endMs": 10900
+  },
+  {
+    "text": "komponen",
+    "startMs": 10900,
+    "endMs": 11262
+  },
+  {
+    "text": "MyVideo",
+    "startMs": 11262,
+    "endMs": 11750
+  },
+  {
+    "text": "dengan",
+    "startMs": 11750,
+    "endMs": 11975
+  },
+  {
+    "text": "useCurrentFrame",
+    "startMs": 11975,
+    "endMs": 12812
+  },
+  {
+    "text": "dan",
+    "startMs": 12812,
+    "endMs": 12988
+  },
+  {
+    "text": "interpolate",
+    "startMs": 12988,
+    "endMs": 13588
+  },
+  {
+    "text": "untuk",
+    "startMs": 13588,
+    "endMs": 13825
+  },
+  {
+    "text": "menggeser",
+    "startMs": 13825,
+    "endMs": 14212
+  },
+  {
+    "text": "teks",
+    "startMs": 14212,
+    "endMs": 14550
+  },
+  {
+    "text": "dari",
+    "startMs": 14550,
+    "endMs": 14738
+  },
+  {
+    "text": "minus",
+    "startMs": 14738,
+    "endMs": 15050
+  },
+  {
+    "text": "dua",
+    "startMs": 15050,
+    "endMs": 15188
+  },
+  {
+    "text": "ratus",
+    "startMs": 15188,
+    "endMs": 15400
+  },
+  {
+    "text": "pixel",
+    "startMs": 15400,
+    "endMs": 15762
+  },
+  {
+    "text": "ke",
+    "startMs": 15762,
+    "endMs": 15850
+  },
+  {
+    "text": "posisi",
+    "startMs": 15850,
+    "endMs": 16212
+  },
+  {
+    "text": "nol",
+    "startMs": 16212,
+    "endMs": 16488
+  },
+  {
+    "text": "dalam",
+    "startMs": 16488,
+    "endMs": 16750
+  },
+  {
+    "text": "enam",
+    "startMs": 16750,
+    "endMs": 16962
+  },
+  {
+    "text": "puluh",
+    "startMs": 16962,
+    "endMs": 17150
+  },
+  {
+    "text": "frame",
+    "startMs": 17150,
+    "endMs": 17650
+  },
+  {
+    "text": "Berikutnya",
+    "startMs": 18488,
+    "endMs": 19238
+  },
+  {
+    "text": "kita",
+    "startMs": 19525,
+    "endMs": 19750
+  },
+  {
+    "text": "langsung",
+    "startMs": 19750,
+    "endMs": 20075
+  },
+  {
+    "text": "bisa",
+    "startMs": 20075,
+    "endMs": 20275
+  },
+  {
+    "text": "melihat",
+    "startMs": 20275,
+    "endMs": 20550
+  },
+  {
+    "text": "hasilnya",
+    "startMs": 20550,
+    "endMs": 21000
+  },
+  {
+    "text": "secara",
+    "startMs": 21000,
+    "endMs": 21338
+  },
+  {
+    "text": "real-time",
+    "startMs": 21338,
+    "endMs": 21788
+  },
+  {
+    "text": "di",
+    "startMs": 21788,
+    "endMs": 21888
+  },
+  {
+    "text": "Remotion",
+    "startMs": 21888,
+    "endMs": 22300
+  },
+  {
+    "text": "Studio",
+    "startMs": 22300,
+    "endMs": 22912
+  },
+  {
+    "text": "Ketika",
+    "startMs": 23762,
+    "endMs": 24025
+  },
+  {
+    "text": "sudah",
+    "startMs": 24025,
+    "endMs": 24225
+  },
+  {
+    "text": "sesuai",
+    "startMs": 24225,
+    "endMs": 24812
+  },
+  {
+    "text": "cukup",
+    "startMs": 25075,
+    "endMs": 25325
+  },
+  {
+    "text": "jalankan",
+    "startMs": 25325,
+    "endMs": 25738
+  },
+  {
+    "text": "satu",
+    "startMs": 25738,
+    "endMs": 25938
+  },
+  {
+    "text": "perintah",
+    "startMs": 25938,
+    "endMs": 26238
+  },
+  {
+    "text": "di",
+    "startMs": 26238,
+    "endMs": 26312
+  },
+  {
+    "text": "terminal",
+    "startMs": 26312,
+    "endMs": 26925
+  },
+  {
+    "text": "npx",
+    "startMs": 27200,
+    "endMs": 27688
+  },
+  {
+    "text": "remotion",
+    "startMs": 27688,
+    "endMs": 28112
+  },
+  {
+    "text": "render",
+    "startMs": 28112,
+    "endMs": 28600
+  },
+  {
+    "text": "dan",
+    "startMs": 28862,
+    "endMs": 29088
+  },
+  {
+    "text": "video",
+    "startMs": 29088,
+    "endMs": 29425
+  },
+  {
+    "text": "MP4",
+    "startMs": 29425,
+    "endMs": 29975
+  },
+  {
+    "text": "siap",
+    "startMs": 29975,
+    "endMs": 30212
+  },
+  {
+    "text": "dihasilkan",
+    "startMs": 30212,
+    "endMs": 30975
+  },
+  {
+    "text": "Dengan",
+    "startMs": 31825,
+    "endMs": 32075
+  },
+  {
+    "text": "alur",
+    "startMs": 32075,
+    "endMs": 32288
+  },
+  {
+    "text": "kerja",
+    "startMs": 32288,
+    "endMs": 32562
+  },
+  {
+    "text": "seperti",
+    "startMs": 32562,
+    "endMs": 32862
+  },
+  {
+    "text": "ini",
+    "startMs": 32862,
+    "endMs": 33312
+  },
+  {
+    "text": "apa",
+    "startMs": 33625,
+    "endMs": 33825
+  },
+  {
+    "text": "saja",
+    "startMs": 33825,
+    "endMs": 34112
+  },
+  {
+    "text": "produk",
+    "startMs": 34112,
+    "endMs": 34375
+  },
+  {
+    "text": "nyata",
+    "startMs": 34375,
+    "endMs": 34662
+  },
+  {
+    "text": "yang",
+    "startMs": 34662,
+    "endMs": 34812
+  },
+  {
+    "text": "bisa",
+    "startMs": 34812,
+    "endMs": 35000
+  },
+  {
+    "text": "dibangun",
+    "startMs": 35000,
+    "endMs": 35375
+  },
+  {
+    "text": "di",
+    "startMs": 35375,
+    "endMs": 35450
+  },
+  {
+    "text": "dunia",
+    "startMs": 35450,
+    "endMs": 35688
+  },
+  {
+    "text": "industri",
+    "startMs": 35688,
+    "endMs": 36300
+  }
+]

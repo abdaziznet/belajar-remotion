@@ -1,0 +1,427 @@
+[
+  {
+    "text": "Halo",
+    "startMs": 100,
+    "endMs": 375
+  },
+  {
+    "text": "semuanya",
+    "startMs": 375,
+    "endMs": 1088
+  },
+  {
+    "text": "selamat",
+    "startMs": 1338,
+    "endMs": 1712
+  },
+  {
+    "text": "datang",
+    "startMs": 1712,
+    "endMs": 2250
+  },
+  {
+    "text": "Hari",
+    "startMs": 3100,
+    "endMs": 3288
+  },
+  {
+    "text": "ini",
+    "startMs": 3288,
+    "endMs": 3550
+  },
+  {
+    "text": "kita",
+    "startMs": 3550,
+    "endMs": 3738
+  },
+  {
+    "text": "akan",
+    "startMs": 3738,
+    "endMs": 3900
+  },
+  {
+    "text": "membahas",
+    "startMs": 3900,
+    "endMs": 4200
+  },
+  {
+    "text": "sebuah",
+    "startMs": 4200,
+    "endMs": 4425
+  },
+  {
+    "text": "topik",
+    "startMs": 4425,
+    "endMs": 4750
+  },
+  {
+    "text": "yang",
+    "startMs": 4750,
+    "endMs": 4862
+  },
+  {
+    "text": "sangat",
+    "startMs": 4862,
+    "endMs": 5112
+  },
+  {
+    "text": "relevan",
+    "startMs": 5112,
+    "endMs": 5500
+  },
+  {
+    "text": "dengan",
+    "startMs": 5500,
+    "endMs": 5688
+  },
+  {
+    "text": "cara",
+    "startMs": 5688,
+    "endMs": 5838
+  },
+  {
+    "text": "kita",
+    "startMs": 5838,
+    "endMs": 6012
+  },
+  {
+    "text": "berkarya",
+    "startMs": 6012,
+    "endMs": 6412
+  },
+  {
+    "text": "di",
+    "startMs": 6412,
+    "endMs": 6512
+  },
+  {
+    "text": "era",
+    "startMs": 6512,
+    "endMs": 6650
+  },
+  {
+    "text": "modern",
+    "startMs": 6650,
+    "endMs": 7188
+  },
+  {
+    "text": "From",
+    "startMs": 7462,
+    "endMs": 7725
+  },
+  {
+    "text": "Vibe",
+    "startMs": 7725,
+    "endMs": 8012
+  },
+  {
+    "text": "Coding",
+    "startMs": 8012,
+    "endMs": 8338
+  },
+  {
+    "text": "to",
+    "startMs": 8338,
+    "endMs": 8475
+  },
+  {
+    "text": "Vibe",
+    "startMs": 8475,
+    "endMs": 8738
+  },
+  {
+    "text": "Content",
+    "startMs": 8738,
+    "endMs": 9275
+  },
+  {
+    "text": "generating",
+    "startMs": 9525,
+    "endMs": 10012
+  },
+  {
+    "text": "content",
+    "startMs": 10012,
+    "endMs": 10375
+  },
+  {
+    "text": "with",
+    "startMs": 10375,
+    "endMs": 10575
+  },
+  {
+    "text": "a",
+    "startMs": 10575,
+    "endMs": 10688
+  },
+  {
+    "text": "framework",
+    "startMs": 10688,
+    "endMs": 11300
+  },
+  {
+    "text": "Kalau",
+    "startMs": 12150,
+    "endMs": 12325
+  },
+  {
+    "text": "selama",
+    "startMs": 12325,
+    "endMs": 12575
+  },
+  {
+    "text": "ini",
+    "startMs": 12575,
+    "endMs": 12825
+  },
+  {
+    "text": "kita",
+    "startMs": 12825,
+    "endMs": 13012
+  },
+  {
+    "text": "terbiasa",
+    "startMs": 13012,
+    "endMs": 13412
+  },
+  {
+    "text": "menulis",
+    "startMs": 13412,
+    "endMs": 13700
+  },
+  {
+    "text": "kode",
+    "startMs": 13700,
+    "endMs": 13988
+  },
+  {
+    "text": "untuk",
+    "startMs": 13988,
+    "endMs": 14200
+  },
+  {
+    "text": "membangun",
+    "startMs": 14200,
+    "endMs": 14538
+  },
+  {
+    "text": "aplikasi",
+    "startMs": 14538,
+    "endMs": 15000
+  },
+  {
+    "text": "web",
+    "startMs": 15000,
+    "endMs": 15212
+  },
+  {
+    "text": "atau",
+    "startMs": 15212,
+    "endMs": 15400
+  },
+  {
+    "text": "backend",
+    "startMs": 15400,
+    "endMs": 15962
+  },
+  {
+    "text": "hari",
+    "startMs": 16262,
+    "endMs": 16462
+  },
+  {
+    "text": "ini",
+    "startMs": 16462,
+    "endMs": 16688
+  },
+  {
+    "text": "kita",
+    "startMs": 16688,
+    "endMs": 16888
+  },
+  {
+    "text": "akan",
+    "startMs": 16888,
+    "endMs": 17050
+  },
+  {
+    "text": "melihat",
+    "startMs": 17050,
+    "endMs": 17350
+  },
+  {
+    "text": "bagaimana",
+    "startMs": 17350,
+    "endMs": 17750
+  },
+  {
+    "text": "pola",
+    "startMs": 17750,
+    "endMs": 17925
+  },
+  {
+    "text": "pikir",
+    "startMs": 17925,
+    "endMs": 18238
+  },
+  {
+    "text": "yang",
+    "startMs": 18238,
+    "endMs": 18388
+  },
+  {
+    "text": "sama",
+    "startMs": 18388,
+    "endMs": 18662
+  },
+  {
+    "text": "bisa",
+    "startMs": 18662,
+    "endMs": 18862
+  },
+  {
+    "text": "dipakai",
+    "startMs": 18862,
+    "endMs": 19288
+  },
+  {
+    "text": "untuk",
+    "startMs": 19288,
+    "endMs": 19500
+  },
+  {
+    "text": "menghasilkan",
+    "startMs": 19500,
+    "endMs": 20038
+  },
+  {
+    "text": "konten",
+    "startMs": 20038,
+    "endMs": 20325
+  },
+  {
+    "text": "video",
+    "startMs": 20325,
+    "endMs": 20675
+  },
+  {
+    "text": "yang",
+    "startMs": 20675,
+    "endMs": 20812
+  },
+  {
+    "text": "terstruktur",
+    "startMs": 20812,
+    "endMs": 21488
+  },
+  {
+    "text": "dinamis",
+    "startMs": 21688,
+    "endMs": 22338
+  },
+  {
+    "text": "dan",
+    "startMs": 22525,
+    "endMs": 22762
+  },
+  {
+    "text": "otomatis",
+    "startMs": 22762,
+    "endMs": 23512
+  },
+  {
+    "text": "Sebelum",
+    "startMs": 24362,
+    "endMs": 24688
+  },
+  {
+    "text": "langsung",
+    "startMs": 24688,
+    "endMs": 24975
+  },
+  {
+    "text": "masuk",
+    "startMs": 24975,
+    "endMs": 25212
+  },
+  {
+    "text": "ke",
+    "startMs": 25212,
+    "endMs": 25262
+  },
+  {
+    "text": "tools-nya",
+    "startMs": 25262,
+    "endMs": 25912
+  },
+  {
+    "text": "mari",
+    "startMs": 26188,
+    "endMs": 26400
+  },
+  {
+    "text": "kita",
+    "startMs": 26400,
+    "endMs": 26575
+  },
+  {
+    "text": "mundur",
+    "startMs": 26575,
+    "endMs": 26812
+  },
+  {
+    "text": "sejenak",
+    "startMs": 26812,
+    "endMs": 27275
+  },
+  {
+    "text": "dan",
+    "startMs": 27275,
+    "endMs": 27412
+  },
+  {
+    "text": "melihat",
+    "startMs": 27412,
+    "endMs": 27675
+  },
+  {
+    "text": "kebutuhan",
+    "startMs": 27675,
+    "endMs": 28150
+  },
+  {
+    "text": "apa",
+    "startMs": 28150,
+    "endMs": 28388
+  },
+  {
+    "text": "yang",
+    "startMs": 28388,
+    "endMs": 28512
+  },
+  {
+    "text": "sebenarnya",
+    "startMs": 28512,
+    "endMs": 29012
+  },
+  {
+    "text": "mendorong",
+    "startMs": 29012,
+    "endMs": 29362
+  },
+  {
+    "text": "pendekatan",
+    "startMs": 29362,
+    "endMs": 29775
+  },
+  {
+    "text": "ini",
+    "startMs": 29775,
+    "endMs": 29938
+  },
+  {
+    "text": "muncul",
+    "startMs": 29938,
+    "endMs": 30525
+  }
+]
